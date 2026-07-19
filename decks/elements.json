@@ -1,0 +1,16 @@
+{
+  "id": "elements",
+  "name": "Chemical Elements",
+  "description": "Element symbols → names",
+  "created": "2026-07-19",
+  "cards": [
+    { "id": "el-h", "front": "H", "back": "Hydrogen" },
+    { "id": "el-he", "front": "He", "back": "Helium" },
+    { "id": "el-c", "front": "C", "back": "Carbon" },
+    { "id": "el-o", "front": "O", "back": "Oxygen" },
+    { "id": "el-na", "front": "Na", "back": "Sodium", "notes": "from Latin 'natrium'" },
+    { "id": "el-fe", "front": "Fe", "back": "Iron", "notes": "from Latin 'ferrum'" },
+    { "id": "el-au", "front": "Au", "back": "Gold", "notes": "from Latin 'aurum'" },
+    { "id": "el-k", "front": "K", "back": "Potassium", "notes": "from Latin 'kalium'" }
+  ]
+}

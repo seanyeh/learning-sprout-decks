@@ -1,0 +1,18 @@
+{
+  "id": "greek-alphabet",
+  "name": "Greek Alphabet",
+  "description": "Greek letters and their names",
+  "created": "2026-07-19",
+  "cards": [
+    { "id": "gr-alpha", "front": "α", "back": "alpha", "tags": ["lowercase"] },
+    { "id": "gr-beta", "front": "β", "back": "beta", "tags": ["lowercase"] },
+    { "id": "gr-gamma", "front": "γ", "back": "gamma", "tags": ["lowercase"] },
+    { "id": "gr-delta", "front": "δ", "back": "delta", "tags": ["lowercase"] },
+    { "id": "gr-epsilon", "front": "ε", "back": "epsilon", "tags": ["lowercase"] },
+    { "id": "gr-theta", "front": "θ", "back": "theta", "tags": ["lowercase"] },
+    { "id": "gr-lambda", "front": "λ", "back": "lambda", "tags": ["lowercase"] },
+    { "id": "gr-pi", "front": "π", "back": "pi", "tags": ["lowercase"], "notes": "≈ 3.14159" },
+    { "id": "gr-sigma", "front": "σ", "back": "sigma", "tags": ["lowercase"] },
+    { "id": "gr-omega", "front": "Ω", "back": "omega", "tags": ["uppercase"], "notes": "also the ohm symbol" }
+  ]
+}
