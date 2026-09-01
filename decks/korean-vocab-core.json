@@ -11,7 +11,7 @@
       "tags": [
         "greetings"
       ],
-      "notes": "안녕 = Sino-Korean 安寧 (ānníng) 'peace, tranquility' — literally 'are you at peace?'"
+      "notes": "안녕 (annyeong) = Sino-Korean 安寧 (ānníng) 'peace, tranquility' — literally 'are you at peace?'"
     },
     {
       "id": "ko-annyeonghi-gaseyo",
@@ -20,7 +20,7 @@
       "tags": [
         "greetings"
       ],
-      "notes": "安寧 (ānníng) + 가다 'to go'. Say this to the person who is walking away."
+      "notes": "安寧 (ānníng) + 가다 (gada) 'to go'. Say this to the person who is walking away."
     },
     {
       "id": "ko-annyeonghi-gyeseyo",
@@ -29,7 +29,7 @@
       "tags": [
         "greetings"
       ],
-      "notes": "安寧 (ānníng) + 계시다 'to stay'. Say this when you are the one leaving."
+      "notes": "安寧 (ānníng) + 계시다 (gyesida) 'to stay'. Say this when you are the one leaving."
     },
     {
       "id": "ko-gamsahamnida",
@@ -39,7 +39,7 @@
         "greetings",
         "sino-korean"
       ],
-      "notes": "감사 = 感謝 (gǎnxiè) 'gratitude' — the same word as Mandarin 感谢."
+      "notes": "감사 (gamsa) = 感謝 (gǎnxiè) 'gratitude' — the same word as Mandarin 感谢."
     },
     {
       "id": "ko-gomawoyo",
@@ -48,7 +48,7 @@
       "tags": [
         "greetings"
       ],
-      "notes": "Native Korean, from 고맙다. Warmer and less stiff than 감사합니다."
+      "notes": "Native Korean, from 고맙다 (gomapda). Warmer and less stiff than 감사합니다 (gamsahamnida)."
     },
     {
       "id": "ko-joesonghamnida",
@@ -58,7 +58,7 @@
         "greetings",
         "sino-korean"
       ],
-      "notes": "죄송 = 罪悚 (zuìsǒng) — 罪 'guilt' + 悚 'to fear'."
+      "notes": "죄송 (joesong) = 罪悚 (zuìsǒng) — 罪 'guilt' + 悚 'to fear'."
     },
     {
       "id": "ko-mianhaeyo",
@@ -68,7 +68,7 @@
         "greetings",
         "sino-korean"
       ],
-      "notes": "미안 = 未安 (wèi'ān) 'not at peace' — i.e. uneasy about what you did."
+      "notes": "미안 (mian) = 未安 (wèi'ān) 'not at peace' — i.e. uneasy about what you did."
     },
     {
       "id": "ko-ne",
@@ -104,7 +104,7 @@
         "greetings",
         "sino-korean"
       ],
-      "notes": "실례 = 失禮 (shīlǐ) 'to lose etiquette'."
+      "notes": "실례 (sillye) = 失禮 (shīlǐ) 'to lose etiquette'."
     },
     {
       "id": "ko-jeogiyo",
@@ -179,7 +179,7 @@
         "greetings",
         "verbs"
       ],
-      "notes": "From 모르다. Irregular: 모르 + 아 → 몰라."
+      "notes": "From 모르다 (moreuda). Irregular: 모르 (moreu) + 아 (a) → 몰라 (molla)."
     },
     {
       "id": "ko-hwaiting",
@@ -198,7 +198,7 @@
       "tags": [
         "people"
       ],
-      "notes": "Use with strangers and anyone older. 저는 = 'as for me'."
+      "notes": "Use with strangers and anyone older. 저는 (jeoneun) = 'as for me'."
     },
     {
       "id": "ko-na",
@@ -225,7 +225,7 @@
       "tags": [
         "people"
       ],
-      "notes": "Used far more than English 'our' — 우리 집 'my house', 우리 엄마 'my mom'."
+      "notes": "Used far more than English 'our' — 우리 집 (uri jip) 'my house', 우리 엄마 (uri eomma) 'my mom'."
     },
     {
       "id": "ko-saram",
@@ -282,7 +282,7 @@
         "people",
         "sino-korean"
       ],
-      "notes": "선생 = 先生 (xiānsheng) 'one born before' + native honorific 님. Also a respectful way to address a professional."
+      "notes": "선생 (seonsaeng) = 先生 (xiānsheng) 'one born before' + native honorific 님 (nim). Also a respectful way to address a professional."
     },
     {
       "id": "ko-haksaeng",
@@ -382,7 +382,7 @@
       "tags": [
         "people"
       ],
-      "notes": "아주머니 is the politer form. 아줌마 can sting if she considers herself young."
+      "notes": "아주머니 (ajumeoni) is the politer form. 아줌마 (ajumma) can sting if she considers herself young."
     },
     {
       "id": "ko-sajangnim",
@@ -392,7 +392,7 @@
         "people",
         "sino-korean"
       ],
-      "notes": "사장 = 社長 (shèzhǎng) 'company head' + 님. Flattering way to address any shop owner."
+      "notes": "사장 (sajang) = 社長 (shèzhǎng) 'company head' + 님 (nim). Flattering way to address any shop owner."
     },
     {
       "id": "ko-ireum",
@@ -418,7 +418,7 @@
       "tags": [
         "questions"
       ],
-      "notes": "Full form 무엇 (mueot); 뭐 is what you actually say."
+      "notes": "Full form 무엇 (mueot); 뭐 (mwo) is what you actually say."
     },
     {
       "id": "ko-nugu",
@@ -469,7 +469,7 @@
         "questions",
         "shopping"
       ],
-      "notes": "얼마예요? = 'How much is it?' Your single most useful shopping phrase."
+      "notes": "얼마예요 (eolmayeyo)? = 'How much is it?' Your single most useful shopping phrase."
     },
     {
       "id": "ko-myeot",
@@ -481,7 +481,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "Always followed by a counter: 몇 개, 몇 명, 몇 시."
+      "notes": "Always followed by a counter: 몇 개 (myeot gae), 몇 명 (myeot myeong), 몇 시 (myeot si)."
     },
     {
       "id": "ko-bap",
@@ -490,7 +490,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Also just means 'food/a meal' — 밥 먹었어요? 'Have you eaten?' is a standard greeting."
+      "notes": "Also just means 'food/a meal' — 밥 먹었어요 (bap meogeosseoyo)? 'Have you eaten?' is a standard greeting."
     },
     {
       "id": "ko-mul",
@@ -518,7 +518,7 @@
         "food",
         "loanword"
       ],
-      "notes": "From Italian/English 'americano'. The default Korean cafe order — 아이스 아메리카노 year-round."
+      "notes": "From Italian/English 'americano'. The default Korean cafe order — 아이스 아메리카노 (aiseu amerikano) year-round."
     },
     {
       "id": "ko-uyu",
@@ -557,7 +557,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native Korean. 술 마시다 = 'to drink (alcohol)'."
+      "notes": "Native Korean. 술 마시다 (sul masida) = 'to drink (alcohol)'."
     },
     {
       "id": "ko-kimchi",
@@ -566,7 +566,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Usually traced to Sino-Korean 沈菜 (chénchài) 'steeped vegetables' → 딤채 → 김치."
+      "notes": "Usually traced to Sino-Korean 沈菜 (chénchài) 'steeped vegetables' → 딤채 (dimchae) → 김치 (kimchi)."
     },
     {
       "id": "ko-gogi",
@@ -575,7 +575,7 @@
       "tags": [
         "food"
       ],
-      "notes": "소고기 beef, 돼지고기 pork, 닭고기 chicken."
+      "notes": "소고기 (sogogi) beef, 돼지고기 (dwaejigogi) pork, 닭고기 (dakgogi) chicken."
     },
     {
       "id": "ko-samgyeopsal",
@@ -584,7 +584,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Hybrid: 삼 = 三 (sān) 'three' + native 겹살 'layered flesh'. The default group dinner."
+      "notes": "Hybrid: 삼 (sam) = 三 (sān) 'three' + native 겹살 (gyeopsal) 'layered flesh'. The default group dinner."
     },
     {
       "id": "ko-chikin",
@@ -594,7 +594,7 @@
         "food",
         "loanword"
       ],
-      "notes": "From English 'chicken', but in Korean it means specifically fried chicken. 치맥 = 치킨 + 맥주."
+      "notes": "From English 'chicken', but in Korean it means specifically fried chicken. 치맥 (chimaek) = 치킨 (chikin) + 맥주 (maekju)."
     },
     {
       "id": "ko-ramyeon",
@@ -624,7 +624,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "From 果實 (guǒshí) 'fruit', worn down from 과실 to 과일."
+      "notes": "From 果實 (guǒshí) 'fruit', worn down from 과실 (gwasil) to 과일 (gwail)."
     },
     {
       "id": "ko-sagwa",
@@ -634,7 +634,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "沙果 (shāguǒ). Homophone with 사과 = 謝過 'apology'."
+      "notes": "沙果 (shāguǒ). Homophone with 사과 (sagwa) = 謝過 'apology'."
     },
     {
       "id": "ko-yachae",
@@ -644,7 +644,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "野菜 (yěcài) 'wild vegetables'. 채소 (菜蔬) is the more formal word."
+      "notes": "野菜 (yěcài) 'wild vegetables'. 채소 (chaeso) (菜蔬) is the more formal word."
     },
     {
       "id": "ko-gyeran",
@@ -654,7 +654,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "鷄卵 (jīluǎn) 'chicken egg' (鷄 is the Korean-standard variant of 雞). Native alternative: 달걀."
+      "notes": "鷄卵 (jīluǎn) 'chicken egg' (鷄 is the Korean-standard variant of 雞). Native alternative: 달걀 (dalgyal)."
     },
     {
       "id": "ko-guk",
@@ -663,7 +663,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native Korean. 찌개 is the thicker, saltier stew."
+      "notes": "Native Korean. 찌개 (jjigae) is the thicker, saltier stew."
     },
     {
       "id": "ko-banchan",
@@ -704,7 +704,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "按酒 (ànjiǔ) — a Korean hanja coinage. Ordering drinks usually means ordering 안주 too."
+      "notes": "按酒 (ànjiǔ) — a Korean hanja coinage. Ordering drinks usually means ordering 안주 (anju) too."
     },
     {
       "id": "ko-jeotgarak",
@@ -731,7 +731,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "맛 'taste' + 있다 'to exist'."
+      "notes": "맛 (mat) 'taste' + 있다 (itda) 'to exist'."
     },
     {
       "id": "ko-madeopseoyo",
@@ -741,7 +741,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "맛 'taste' + 없다 'to not exist'. Pronounced 마덥써요."
+      "notes": "맛 (mat) 'taste' + 없다 (eopda) 'to not exist'. Pronounced 마덥써요 (madeopsseoyo)."
     },
     {
       "id": "ko-baegopayo",
@@ -751,7 +751,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "배 'belly' + 고프다 'to be empty'."
+      "notes": "배 (bae) 'belly' + 고프다 (gopeuda) 'to be empty'."
     },
     {
       "id": "ko-baebulleoyo",
@@ -761,7 +761,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "배 'belly' + 부르다 'to be swollen'."
+      "notes": "배 (bae) 'belly' + 부르다 (bureuda) 'to be swollen'."
     },
     {
       "id": "ko-maewoyo",
@@ -771,7 +771,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "From 맵다 — a ㅂ-irregular verb: 맵 + 어요 → 매워요."
+      "notes": "From 맵다 (maepda) — a ㅂ-irregular verb: 맵 (maep) + 어요 (eoyo) → 매워요 (maewoyo)."
     },
     {
       "id": "ko-pojang",
@@ -782,7 +782,7 @@
         "shopping",
         "sino-korean"
       ],
-      "notes": "包裝 (bāozhuāng). 포장해 주세요 = 'to go, please'."
+      "notes": "包裝 (bāozhuāng). 포장해 주세요 (pojanghae juseyo) = 'to go, please'."
     },
     {
       "id": "ko-baedal",
@@ -823,7 +823,7 @@
         "shopping",
         "loanword"
       ],
-      "notes": "From English 'card'. 카드요 = 'card, please' at checkout."
+      "notes": "From English 'card'. 카드요 (kadeuyo) = 'card, please' at checkout."
     },
     {
       "id": "ko-hyeongeum",
@@ -843,7 +843,7 @@
         "shopping",
         "sino-korean"
       ],
-      "notes": "計算 (jìsuàn) 'calculation'. 계산해 주세요 = 'check, please'."
+      "notes": "計算 (jìsuàn) 'calculation'. 계산해 주세요 (gyesanhae juseyo) = 'check, please'."
     },
     {
       "id": "ko-yeongsujeung",
@@ -863,7 +863,7 @@
         "shopping",
         "sino-korean"
       ],
-      "notes": "封套 (fēngtào) 'sealed cover'. 봉투 주세요 = 'can I get a bag'."
+      "notes": "封套 (fēngtào) 'sealed cover'. 봉투 주세요 (bongtu juseyo) = 'can I get a bag'."
     },
     {
       "id": "ko-pyeonuijeom",
@@ -874,7 +874,7 @@
         "places",
         "sino-korean"
       ],
-      "notes": "便宜店 — 편의 便宜 (piányi) + 점 店 (diàn). A Korean coinage; in Mandarin 便宜 means 'cheap'."
+      "notes": "便宜店 — 편의 (pyeonui) 便宜 (piányi) + 점 (jeom) 店 (diàn). A Korean coinage; in Mandarin 便宜 means 'cheap'."
     },
     {
       "id": "ko-sijang",
@@ -915,7 +915,7 @@
         "shopping",
         "adjectives"
       ],
-      "notes": "From 싸다."
+      "notes": "From 싸다 (ssada)."
     },
     {
       "id": "ko-bissayo",
@@ -925,7 +925,7 @@
         "shopping",
         "adjectives"
       ],
-      "notes": "From 비싸다. Note 싸다/비싸다 differ by one syllable — don't mix them up."
+      "notes": "From 비싸다 (bissada). Note 싸다 (ssada)/비싸다 (bissada) differ by one syllable — don't mix them up."
     },
     {
       "id": "ko-seil",
@@ -955,7 +955,7 @@
         "shopping",
         "verbs"
       ],
-      "notes": "From 주다 'to give'. Noun + 주세요 orders anything: 물 주세요."
+      "notes": "From 주다 (juda) 'to give'. Noun + 주세요 (juseyo) orders anything: 물 주세요 (mul juseyo)."
     },
     {
       "id": "ko-sada",
@@ -965,7 +965,7 @@
         "shopping",
         "verbs"
       ],
-      "notes": "Polite: 사요."
+      "notes": "Polite: 사요 (sayo)."
     },
     {
       "id": "ko-palda",
@@ -975,7 +975,7 @@
         "shopping",
         "verbs"
       ],
-      "notes": "Polite: 팔아요."
+      "notes": "Polite: 팔아요 (parayo)."
     },
     {
       "id": "ko-taekbae",
@@ -995,7 +995,7 @@
         "shopping",
         "loanword"
       ],
-      "notes": "From English 'size'. 크기 is the native word but 사이즈 is what shops use."
+      "notes": "From English 'size'. 크기 (keugi) is the native word but 사이즈 (saijeu) is what shops use."
     },
     {
       "id": "ko-num-hana",
@@ -1004,7 +1004,7 @@
       "tags": [
         "numbers"
       ],
-      "notes": "Native numbers count things, people, ages, hours. Before a counter it shortens: 한 개."
+      "notes": "Native numbers count things, people, ages, hours. Before a counter it shortens: 한 개 (han gae)."
     },
     {
       "id": "ko-num-dul",
@@ -1013,7 +1013,7 @@
       "tags": [
         "numbers"
       ],
-      "notes": "Shortens to 두 before a counter: 두 명."
+      "notes": "Shortens to 두 (du) before a counter: 두 명 (du myeong)."
     },
     {
       "id": "ko-num-set",
@@ -1022,7 +1022,7 @@
       "tags": [
         "numbers"
       ],
-      "notes": "Shortens to 세: 세 잔."
+      "notes": "Shortens to 세 (se): 세 잔 (se jan)."
     },
     {
       "id": "ko-num-net",
@@ -1031,7 +1031,7 @@
       "tags": [
         "numbers"
       ],
-      "notes": "Shortens to 네: 네 개."
+      "notes": "Shortens to 네 (ne): 네 개 (ne gae)."
     },
     {
       "id": "ko-num-daseot",
@@ -1063,8 +1063,7 @@
       "back": "여덟 (yeodeol)",
       "tags": [
         "numbers"
-      ],
-      "notes": "Pronounced 여덜."
+      ]
     },
     {
       "id": "ko-num-ahop",
@@ -1200,7 +1199,7 @@
         "numbers",
         "sino-korean"
       ],
-      "notes": "千 (qiān). 천 원 ≈ the price of a coffee at a convenience store."
+      "notes": "千 (qiān). 천 원 (cheon won) ≈ the price of a coffee at a convenience store."
     },
     {
       "id": "ko-num-man",
@@ -1210,7 +1209,7 @@
         "numbers",
         "sino-korean"
       ],
-      "notes": "萬 (wàn). Korean counts in units of 10,000, so 30,000 won is 삼만 원, not '30 thousand'."
+      "notes": "萬 (wàn). Korean counts in units of 10,000, so 30,000 won is 삼만 원 (samman won), not '30 thousand'."
     },
     {
       "id": "ko-counter-gae",
@@ -1222,7 +1221,7 @@
         "bound",
         "counter"
       ],
-      "notes": "個 (gè). The default counter — 세 개 'three of them'."
+      "notes": "個 (gè). The default counter — 세 개 (se gae) 'three of them'."
     },
     {
       "id": "ko-counter-myeong",
@@ -1234,7 +1233,7 @@
         "bound",
         "counter"
       ],
-      "notes": "名 (míng). 네 명이요 = 'table for four'."
+      "notes": "名 (míng). 네 명이요 (ne myeongiyo) = 'table for four'."
     },
     {
       "id": "ko-counter-jan",
@@ -1246,7 +1245,7 @@
         "bound",
         "counter"
       ],
-      "notes": "盞 (zhǎn). 커피 두 잔."
+      "notes": "盞 (zhǎn). 커피 두 잔 (keopi du jan)."
     },
     {
       "id": "ko-counter-byeong",
@@ -1258,7 +1257,7 @@
         "bound",
         "counter"
       ],
-      "notes": "甁 / 瓶 (píng). 소주 한 병."
+      "notes": "甁 / 瓶 (píng). 소주 한 병 (soju han byeong)."
     },
     {
       "id": "ko-counter-sal",
@@ -1269,7 +1268,7 @@
         "bound",
         "counter"
       ],
-      "notes": "Native Korean, used with native numbers: 스무 살 '20 years old'."
+      "notes": "Native Korean, used with native numbers: 스무 살 (seumu sal) '20 years old'."
     },
     {
       "id": "ko-oneul",
@@ -1344,7 +1343,7 @@
       "tags": [
         "time"
       ],
-      "notes": "Homophone with 밤 'chestnut'."
+      "notes": "Homophone with 밤 (bam) 'chestnut'."
     },
     {
       "id": "ko-jumal",
@@ -1364,7 +1363,7 @@
         "time",
         "sino-korean"
       ],
-      "notes": "曜日 (yàorì), from Japanese 曜日 (yōbi). 월요일 Mon, 화요일 Tue, 수요일 Wed, 목요일 Thu, 금요일 Fri, 토요일 Sat, 일요일 Sun."
+      "notes": "曜日 (yàorì), from Japanese 曜日 (yōbi). 월요일 (woryoil) Mon, 화요일 (hwayoil) Tue, 수요일 (suyoil) Wed, 목요일 (mogyoil) Thu, 금요일 (geumyoil) Fri, 토요일 (toyoil) Sat, 일요일 (iryoil) Sun."
     },
     {
       "id": "ko-sigan",
@@ -1387,7 +1386,7 @@
         "bound",
         "counter"
       ],
-      "notes": "時 (shí). Takes NATIVE numbers: 세 시 = 3 o'clock."
+      "notes": "時 (shí). Takes NATIVE numbers: 세 시 (se si) = 3 o'clock."
     },
     {
       "id": "ko-bun",
@@ -1400,7 +1399,7 @@
         "bound",
         "counter"
       ],
-      "notes": "分 (fēn). Takes SINO numbers: 삼십 분 = 30 minutes. So 3:30 is 세 시 삼십 분."
+      "notes": "分 (fēn). Takes SINO numbers: 삼십 분 (samsip bun) = 30 minutes. So 3:30 is 세 시 삼십 분 (se si samsip bun)."
     },
     {
       "id": "ko-najunge",
@@ -1419,7 +1418,7 @@
         "time",
         "adverbs"
       ],
-      "notes": "빨리빨리 is practically a national catchphrase."
+      "notes": "빨리빨리 (ppallippalli) is practically a national catchphrase."
     },
     {
       "id": "ko-cheoncheonhi",
@@ -1429,7 +1428,7 @@
         "time",
         "adverbs"
       ],
-      "notes": "천천히 말해 주세요 = 'please speak slowly' — learn this one early."
+      "notes": "천천히 말해 주세요 (cheoncheonhi malhae juseyo) = 'please speak slowly' — learn this one early."
     },
     {
       "id": "ko-ajik",
@@ -1456,7 +1455,7 @@
       "tags": [
         "places"
       ],
-      "notes": "Also 'shop' as a suffix: 술집 bar, 밥집 eatery."
+      "notes": "Also 'shop' as a suffix: 술집 (suljip) bar, 밥집 (bapjip) eatery."
     },
     {
       "id": "ko-hakgyo",
@@ -1486,7 +1485,7 @@
         "places",
         "sino-korean"
       ],
-      "notes": "化粧室 (huàzhuāngshì) 'makeup room'. 화장실 어디예요?"
+      "notes": "化粧室 (huàzhuāngshì) 'makeup room'. 화장실 어디예요 (hwajangsil eodiyeyo)?"
     },
     {
       "id": "ko-yeok",
@@ -1496,7 +1495,7 @@
         "places",
         "sino-korean"
       ],
-      "notes": "驛 (yì) 'post station'. Attaches to station names: 강남역."
+      "notes": "驛 (yì) 'post station'. Attaches to station names: 강남역 (gangnamyeok)."
     },
     {
       "id": "ko-jihacheol",
@@ -1576,7 +1575,7 @@
         "places",
         "sino-korean"
       ],
-      "notes": "房 (fáng). Suffix for rented rooms: 노래방, PC방, 찜질방."
+      "notes": "房 (fáng). Suffix for rented rooms: 노래방 (noraebang), PC방 (bang), 찜질방 (jjimjilbang)."
     },
     {
       "id": "ko-noraebang",
@@ -1586,7 +1585,7 @@
         "places",
         "slang"
       ],
-      "notes": "Hybrid: native 노래 'song' + 房 (fáng) 'room'. The standard second stop of a night out."
+      "notes": "Hybrid: native 노래 (norae) 'song' + 房 (fáng) 'room'. The standard second stop of a night out."
     },
     {
       "id": "ko-suljip",
@@ -1596,7 +1595,7 @@
         "places",
         "food"
       ],
-      "notes": "술 'alcohol' + 집 'house'."
+      "notes": "술 (sul) 'alcohol' + 집 (jip) 'house'."
     },
     {
       "id": "ko-geuncheo",
@@ -1615,7 +1614,7 @@
       "tags": [
         "places"
       ],
-      "notes": "여기 / 거기 / 저기 = here / there / over there."
+      "notes": "여기 (yeogi) / 거기 (geogi) / 저기 (jeogi) = here / there / over there."
     },
     {
       "id": "ko-geogi",
@@ -1648,7 +1647,7 @@
       "tags": [
         "places"
       ],
-      "notes": "Don't confuse with 안 the negation prefix (안 가요 'I'm not going')."
+      "notes": "Don't confuse with 안 (an) the negation prefix (안 가요 (an gayo) 'I'm not going')."
     },
     {
       "id": "ko-bakk",
@@ -1675,7 +1674,7 @@
       "tags": [
         "sino-korean"
       ],
-      "notes": "韓國語 (hánguóyǔ). 어 = 語 'language'. Also 한국말 with native 말."
+      "notes": "韓國語 (hánguóyǔ). 어 (eo) = 語 'language'. Also 한국말 (hangungmal) with native 말 (mal)."
     },
     {
       "id": "ko-yeongeo",
@@ -1703,7 +1702,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 가요. Past: 갔어요."
+      "notes": "Polite: 가요 (gayo). Past: 갔어요 (gasseoyo)."
     },
     {
       "id": "ko-oda",
@@ -1712,7 +1711,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 와요."
+      "notes": "Polite: 와요 (wayo)."
     },
     {
       "id": "ko-hada",
@@ -1721,7 +1720,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 해요. The workhorse — attach it to hundreds of nouns to make verbs."
+      "notes": "Polite: 해요 (haeyo). The workhorse — attach it to hundreds of nouns to make verbs."
     },
     {
       "id": "ko-meokda",
@@ -1731,7 +1730,7 @@
         "verbs",
         "food"
       ],
-      "notes": "Polite: 먹어요."
+      "notes": "Polite: 먹어요 (meogeoyo)."
     },
     {
       "id": "ko-masida",
@@ -1741,7 +1740,7 @@
         "verbs",
         "food"
       ],
-      "notes": "Polite: 마셔요."
+      "notes": "Polite: 마셔요 (masyeoyo)."
     },
     {
       "id": "ko-boda",
@@ -1750,7 +1749,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 봐요. Also 'to try': 먹어 봐요 'give it a taste'."
+      "notes": "Polite: 봐요 (bwayo). Also 'to try': 먹어 봐요 (meogeo bwayo) 'give it a taste'."
     },
     {
       "id": "ko-deutda",
@@ -1759,7 +1758,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "ㄷ-irregular: 들어요, 들었어요."
+      "notes": "ㄷ-irregular: 들어요 (deureoyo), 들었어요 (deureosseoyo)."
     },
     {
       "id": "ko-malhada",
@@ -1768,7 +1767,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "말 'speech' + 하다."
+      "notes": "말 (mal) 'speech' + 하다 (hada)."
     },
     {
       "id": "ko-alda",
@@ -1777,7 +1776,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 알아요. Opposite is 모르다, not a negated 알다."
+      "notes": "Polite: 알아요 (arayo). Opposite is 모르다 (moreuda), not a negated 알다 (alda)."
     },
     {
       "id": "ko-itda",
@@ -1786,7 +1785,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 있어요. Covers both 'there is' and 'I have'."
+      "notes": "Polite: 있어요 (isseoyo). Covers both 'there is' and 'I have'."
     },
     {
       "id": "ko-eopda",
@@ -1795,7 +1794,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 없어요. Its own word, not 있다 negated."
+      "notes": "Polite: 없어요 (eopseoyo). Its own word, not 있다 (itda) negated."
     },
     {
       "id": "ko-juda",
@@ -1804,7 +1803,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 줘요. Honorific request form: 주세요."
+      "notes": "Polite: 줘요 (jwoyo). Honorific request form: 주세요 (juseyo)."
     },
     {
       "id": "ko-batda",
@@ -1813,7 +1812,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 받아요."
+      "notes": "Polite: 받아요 (badayo)."
     },
     {
       "id": "ko-mannada",
@@ -1822,7 +1821,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 만나요. Takes 을/를: 친구를 만나요."
+      "notes": "Polite: 만나요 (mannayo). Takes 을 (eul)/를 (reul): 친구를 만나요 (chingureul mannayo)."
     },
     {
       "id": "ko-nolda",
@@ -1832,7 +1831,7 @@
         "verbs",
         "slang"
       ],
-      "notes": "Polite: 놀아요. For adults it means 'hang out', not childish play."
+      "notes": "Polite: 놀아요 (norayo). For adults it means 'hang out', not childish play."
     },
     {
       "id": "ko-jada",
@@ -1841,7 +1840,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 자요."
+      "notes": "Polite: 자요 (jayo)."
     },
     {
       "id": "ko-ireonada",
@@ -1850,7 +1849,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 일어나요."
+      "notes": "Polite: 일어나요 (ireonayo)."
     },
     {
       "id": "ko-joahada",
@@ -1859,7 +1858,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 좋아해요. A verb taking 을/를 — distinct from 좋다 'to be good', which takes 이/가."
+      "notes": "Polite: 좋아해요 (joahaeyo). A verb taking 을 (eul)/를 (reul) — distinct from 좋다 (jota) 'to be good', which takes 이 (i)/가 (ga)."
     },
     {
       "id": "ko-sireohada",
@@ -1868,7 +1867,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 싫어해요."
+      "notes": "Polite: 싫어해요 (sireohaeyo)."
     },
     {
       "id": "ko-gongbuhada",
@@ -1878,7 +1877,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "공부 = 工夫 (gōngfu) — in Mandarin the same characters mean 'effort/time' (and give us kung fu); Korean narrowed it to 'study'."
+      "notes": "공부 (gongbu) = 工夫 (gōngfu) — in Mandarin the same characters mean 'effort/time' (and give us kung fu); Korean narrowed it to 'study'."
     },
     {
       "id": "ko-ilhada",
@@ -1887,7 +1886,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Native 일 'work' + 하다."
+      "notes": "Native 일 (il) 'work' + 하다 (hada)."
     },
     {
       "id": "ko-gidarida",
@@ -1896,7 +1895,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 기다려요."
+      "notes": "Polite: 기다려요 (gidaryeoyo)."
     },
     {
       "id": "ko-chatda",
@@ -1905,7 +1904,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 찾아요. Also 'to withdraw' money."
+      "notes": "Polite: 찾아요 (chajayo). Also 'to withdraw' money."
     },
     {
       "id": "ko-sseuda",
@@ -1914,7 +1913,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 써요. Also means 'to be bitter' — three homonyms in one."
+      "notes": "Polite: 써요 (sseoyo). Also means 'to be bitter' — three homonyms in one."
     },
     {
       "id": "ko-ikda",
@@ -1923,7 +1922,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 읽어요, pronounced 일거요."
+      "notes": "Polite: 읽어요 (ilgeoyo)."
     },
     {
       "id": "ko-baeuda",
@@ -1932,7 +1931,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 배워요."
+      "notes": "Polite: 배워요 (baewoyo)."
     },
     {
       "id": "ko-sijakhada",
@@ -1942,7 +1941,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "시작 = 始作 (shǐzuò) — a Korean hanja coinage; Mandarin says 開始 instead."
+      "notes": "시작 (sijak) = 始作 (shǐzuò) — a Korean hanja coinage; Mandarin says 開始 instead."
     },
     {
       "id": "ko-kkeutnada",
@@ -1951,7 +1950,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "끝 'end' + 나다. Polite: 끝나요."
+      "notes": "끝 (kkeut) 'end' + 나다 (nada). Polite: 끝나요 (kkeunnayo)."
     },
     {
       "id": "ko-saenggakhada",
@@ -1960,7 +1959,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "생각 is native Korean, unusually for an abstract noun."
+      "notes": "생각 (saenggak) is native Korean, unusually for an abstract noun."
     },
     {
       "id": "ko-piryohada",
@@ -1970,7 +1969,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "필요 = 必要 (bìyào). Takes 이/가: 시간이 필요해요."
+      "notes": "필요 (piryo) = 必要 (bìyào). Takes 이 (i)/가 (ga): 시간이 필요해요 (sigani piryohaeyo)."
     },
     {
       "id": "ko-junbihada",
@@ -1980,7 +1979,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "준비 = 準備 (zhǔnbèi)."
+      "notes": "준비 (junbi) = 準備 (zhǔnbèi)."
     },
     {
       "id": "ko-jeonhwahada",
@@ -1990,7 +1989,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "전화 = 電話 (diànhuà) 'electric speech'."
+      "notes": "전화 (jeonhwa) = 電話 (diànhuà) 'electric speech'."
     },
     {
       "id": "ko-undonghada",
@@ -2000,7 +1999,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "운동 = 運動 (yùndòng) 'movement'."
+      "notes": "운동 (undong) = 運動 (yùndòng) 'movement'."
     },
     {
       "id": "ko-geotda",
@@ -2009,7 +2008,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "ㄷ-irregular: 걸어요."
+      "notes": "ㄷ-irregular: 걸어요 (georeoyo)."
     },
     {
       "id": "ko-tada",
@@ -2018,7 +2017,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 타요. 버스를 타요."
+      "notes": "Polite: 타요 (tayo). 버스를 타요 (beoseureul tayo)."
     },
     {
       "id": "ko-naerida",
@@ -2027,7 +2026,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 내려요."
+      "notes": "Polite: 내려요 (naeryeoyo)."
     },
     {
       "id": "ko-jota",
@@ -2036,7 +2035,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 좋아요. Korean adjectives are verbs — they conjugate just like 먹다."
+      "notes": "Polite: 좋아요 (joayo). Korean adjectives are verbs — they conjugate just like 먹다 (meokda)."
     },
     {
       "id": "ko-nappeuda",
@@ -2045,7 +2044,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅡ-irregular: 나빠요."
+      "notes": "ㅡ-irregular: 나빠요 (nappayo)."
     },
     {
       "id": "ko-keuda",
@@ -2054,7 +2053,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅡ-irregular: 커요."
+      "notes": "ㅡ-irregular: 커요 (keoyo)."
     },
     {
       "id": "ko-jakda",
@@ -2063,7 +2062,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 작아요. Don't confuse with 적다 'to be few'."
+      "notes": "Polite: 작아요 (jagayo). Don't confuse with 적다 (jeokda) 'to be few'."
     },
     {
       "id": "ko-manta",
@@ -2072,7 +2071,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 많아요, pronounced 마나요."
+      "notes": "Polite: 많아요 (manayo)."
     },
     {
       "id": "ko-yeppeuda",
@@ -2081,7 +2080,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅡ-irregular: 예뻐요."
+      "notes": "ㅡ-irregular: 예뻐요 (yeppeoyo)."
     },
     {
       "id": "ko-meositda",
@@ -2090,7 +2089,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 멋있어요. The compliment you give a person or an outfit."
+      "notes": "Polite: 멋있어요 (meosisseoyo). The compliment you give a person or an outfit."
     },
     {
       "id": "ko-jaemiitda",
@@ -2099,7 +2098,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "재미 'fun' + 있다. Opposite: 재미없다 'boring'."
+      "notes": "재미 (jaemi) 'fun' + 있다 (itda). Opposite: 재미없다 (jaemieopda) 'boring'."
     },
     {
       "id": "ko-himdeulda",
@@ -2108,7 +2107,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "힘 'strength' + 들다 'to take'. Constant in daily conversation."
+      "notes": "힘 (him) 'strength' + 들다 (deulda) 'to take'. Constant in daily conversation."
     },
     {
       "id": "ko-swipda",
@@ -2117,7 +2116,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 쉬워요."
+      "notes": "ㅂ-irregular: 쉬워요 (swiwoyo)."
     },
     {
       "id": "ko-eoryeopda",
@@ -2126,7 +2125,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 어려워요."
+      "notes": "ㅂ-irregular: 어려워요 (eoryeowoyo)."
     },
     {
       "id": "ko-bappeuda",
@@ -2135,7 +2134,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅡ-irregular: 바빠요."
+      "notes": "ㅡ-irregular: 바빠요 (bappayo)."
     },
     {
       "id": "ko-pigonhada",
@@ -2145,7 +2144,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "피곤 = 疲困 (píkùn) 'weary + distressed'."
+      "notes": "피곤 (pigon) = 疲困 (píkùn) 'weary + distressed'."
     },
     {
       "id": "ko-deopda",
@@ -2155,7 +2154,7 @@
         "adjectives",
         "weather"
       ],
-      "notes": "ㅂ-irregular: 더워요. For hot objects use 뜨겁다."
+      "notes": "ㅂ-irregular: 더워요 (deowoyo). For hot objects use 뜨겁다 (tteugeopda)."
     },
     {
       "id": "ko-chupda",
@@ -2165,7 +2164,7 @@
         "adjectives",
         "weather"
       ],
-      "notes": "ㅂ-irregular: 추워요. For cold objects use 차갑다."
+      "notes": "ㅂ-irregular: 추워요 (chuwoyo). For cold objects use 차갑다 (chagapda)."
     },
     {
       "id": "ko-tteugeopda",
@@ -2174,7 +2173,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 뜨거워요."
+      "notes": "ㅂ-irregular: 뜨거워요 (tteugeowoyo)."
     },
     {
       "id": "ko-chagapda",
@@ -2183,7 +2182,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 차가워요."
+      "notes": "ㅂ-irregular: 차가워요 (chagawoyo)."
     },
     {
       "id": "ko-apeuda",
@@ -2192,7 +2191,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅡ-irregular: 아파요. 머리가 아파요 'my head hurts'."
+      "notes": "ㅡ-irregular: 아파요 (apayo). 머리가 아파요 (meoriga apayo) 'my head hurts'."
     },
     {
       "id": "ko-sae",
@@ -2203,7 +2202,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "A true adjective that only sits before a noun: 새 옷. Homophone with 새 'bird'."
+      "notes": "A true adjective that only sits before a noun: 새 옷 (sae ot). Homophone with 새 (sae) 'bird'."
     },
     {
       "id": "ko-jinjja",
@@ -2213,7 +2212,7 @@
         "adverbs",
         "slang"
       ],
-      "notes": "Hybrid: 진 = 眞 (zhēn) 'true' + native suffix 짜. 진짜? on its own = 'seriously?'"
+      "notes": "Hybrid: 진 (jin) = 眞 (zhēn) 'true' + native suffix 짜 (jja). 진짜 (jinjja)? on its own = 'seriously?'"
     },
     {
       "id": "ko-jeongmal",
@@ -2222,7 +2221,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Hybrid: 정 = 正 (zhèng) 'correct' + native 말 'word'. Slightly more formal than 진짜."
+      "notes": "Hybrid: 정 (jeong) = 正 (zhèng) 'correct' + native 말 (mal) 'word'. Slightly more formal than 진짜 (jinjja)."
     },
     {
       "id": "ko-neomu",
@@ -2231,7 +2230,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Strictly 'excessively', but colloquially just an intensifier: 너무 좋아요."
+      "notes": "Strictly 'excessively', but colloquially just an intensifier: 너무 좋아요 (neomu joayo)."
     },
     {
       "id": "ko-jogeum",
@@ -2240,7 +2239,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Shortened to 좀 in speech; 좀 also softens requests: 물 좀 주세요."
+      "notes": "Shortened to 좀 (jom) in speech; 좀 (jom) also softens requests: 물 좀 주세요 (mul jom juseyo)."
     },
     {
       "id": "ko-mani",
@@ -2249,7 +2248,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Adverb form of 많다. Pronounced 마니."
+      "notes": "Adverb form of 많다 (manta)."
     },
     {
       "id": "ko-da",
@@ -2258,7 +2257,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "다 먹었어요 'I ate it all'."
+      "notes": "다 먹었어요 (da meogeosseoyo) 'I ate it all'."
     },
     {
       "id": "ko-tto",
@@ -2267,7 +2266,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "또 오세요 = 'come again', said as you leave a shop."
+      "notes": "또 오세요 (tto oseyo) = 'come again', said as you leave a shop."
     },
     {
       "id": "ko-gachi",
@@ -2277,7 +2276,7 @@
         "adverbs",
         "slang"
       ],
-      "notes": "Pronounced 가치. 같이 갈래요? 'want to go together?'"
+      "notes": "같이 갈래요 (gachi gallaeyo)? 'want to go together?'"
     },
     {
       "id": "ko-honja",
@@ -2286,7 +2285,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "혼밥 = eating alone, 혼술 = drinking alone."
+      "notes": "혼밥 (honbap) = eating alone, 혼술 (honsul) = drinking alone."
     },
     {
       "id": "ko-geunyang",
@@ -2296,7 +2295,7 @@
         "adverbs",
         "slang"
       ],
-      "notes": "The all-purpose shrug answer to 왜?"
+      "notes": "The all-purpose shrug answer to 왜 (wae)?"
     },
     {
       "id": "ko-mullon",
@@ -2316,7 +2315,7 @@
         "adverbs",
         "sino-korean"
       ],
-      "notes": "第一 (dìyī) 'number one'. Native equivalent: 가장."
+      "notes": "第一 (dìyī) 'number one'. Native equivalent: 가장 (gajang)."
     },
     {
       "id": "ko-ama",
@@ -2333,7 +2332,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Joins sentences. To join nouns use 하고 or 랑."
+      "notes": "Joins sentences. To join nouns use 하고 (hago) or 랑 (rang)."
     },
     {
       "id": "ko-geunde",
@@ -2343,7 +2342,7 @@
         "adverbs",
         "slang"
       ],
-      "notes": "Contraction of 그런데. Constant in casual speech."
+      "notes": "Contraction of 그런데 (geureonde). Constant in casual speech."
     },
     {
       "id": "ko-geuraeseo",
@@ -2368,7 +2367,7 @@
       "tags": [
         "slang"
       ],
-      "notes": "Hybrid: 대 = 大 (dà) 'big' + native 박 'gourd', from a folktale where a gourd bursts open with treasure."
+      "notes": "Hybrid: 대 (dae) = 大 (dà) 'big' + native 박 (bak) 'gourd', from a folktale where a gourd bursts open with treasure."
     },
     {
       "id": "ko-heol",
@@ -2386,7 +2385,7 @@
       "tags": [
         "slang"
       ],
-      "notes": "Korean slang; origin uncertain. 너 짱이야 'you're the best'."
+      "notes": "Korean slang; origin uncertain. 너 짱이야 (neo jjangiya) 'you're the best'."
     },
     {
       "id": "ko-selka",
@@ -2406,7 +2405,7 @@
         "slang",
         "loanword"
       ],
-      "notes": "Short for 아르바이트, from German Arbeit 'work', borrowed via Japanese アルバイト (arubaito)."
+      "notes": "Short for 아르바이트 (areubaiteu), from German Arbeit 'work', borrowed via Japanese アルバイト (arubaito)."
     },
     {
       "id": "ko-sogaeting",
@@ -2416,7 +2415,7 @@
         "slang",
         "loanword"
       ],
-      "notes": "Hybrid: 소개 = 紹介 (shàojiè) 'introduction' + '-ting' clipped from English 'meeting'."
+      "notes": "Hybrid: 소개 (sogae) = 紹介 (shàojiè) 'introduction' + '-ting' clipped from English 'meeting'."
     },
     {
       "id": "ko-hoesik",
@@ -2445,7 +2444,7 @@
       "tags": [
         "slang"
       ],
-      "notes": "Native: 눈 'eye' + 치. 눈치가 없다 = 'can't read a room'."
+      "notes": "Native: 눈 (nun) 'eye' + 치 (chi). 눈치가 없다 (nunchiga eopda) = 'can't read a room'."
     },
     {
       "id": "ko-kol",
@@ -2465,7 +2464,7 @@
         "slang",
         "food"
       ],
-      "notes": "한 잔 'one glass' + 하다. Never literally one glass."
+      "notes": "한 잔 (han jan) 'one glass' + 하다 (hada). Never literally one glass."
     },
     {
       "id": "ko-pati",
@@ -2485,7 +2484,7 @@
         "objects",
         "loanword"
       ],
-      "notes": "Konglish 'hand phone' — not an English term. Also 휴대폰 (携帶 xiédài 'portable' + phone)."
+      "notes": "Konglish 'hand phone' — not an English term. Also 휴대폰 (hyudaepon) (携帶 xiédài 'portable' + phone)."
     },
     {
       "id": "ko-seumateupon",
@@ -2515,7 +2514,7 @@
         "objects",
         "loanword"
       ],
-      "notes": "Konglish from 'notebook' — means a laptop, not a paper notebook (that's 공책)."
+      "notes": "Konglish from 'notebook' — means a laptop, not a paper notebook (that's 공책 (gongchaek))."
     },
     {
       "id": "ko-inteonet",
@@ -2535,7 +2534,7 @@
         "objects",
         "loanword"
       ],
-      "notes": "From English 'wifi'. 와이파이 돼요? = 'is there wifi?'"
+      "notes": "From English 'wifi'. 와이파이 돼요 (waipai dwaeyo)? = 'is there wifi?'"
     },
     {
       "id": "ko-eeokeon",
@@ -2656,7 +2655,7 @@
         "objects",
         "sino-korean"
       ],
-      "notes": "音樂 (yīnyuè) — 樂 is read 악 here, 락/낙 elsewhere."
+      "notes": "音樂 (yīnyuè) — 樂 is read 악 (ak) here, 락 (rak)/낙 (nak) elsewhere."
     },
     {
       "id": "ko-norae",
@@ -2665,7 +2664,7 @@
       "tags": [
         "objects"
       ],
-      "notes": "Native Korean, related to 놀다 'to play'."
+      "notes": "Native Korean, related to 놀다 (nolda) 'to play'."
     },
     {
       "id": "ko-geim",
@@ -2696,7 +2695,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "Contracts to 거 in speech: 이거 'this thing', 제 거 'mine'."
+      "notes": "Contracts to 거 (geo) in speech: 이거 (igeo) 'this thing', 제 거 (je geo) 'mine'."
     },
     {
       "id": "ko-nalssi",
@@ -2705,7 +2704,7 @@
       "tags": [
         "weather"
       ],
-      "notes": "날 'day' + 씨."
+      "notes": "날 (nal) 'day' + 씨 (ssi)."
     },
     {
       "id": "ko-bi",
@@ -2714,7 +2713,7 @@
       "tags": [
         "weather"
       ],
-      "notes": "비가 와요 = 'it's raining' (literally 'rain comes')."
+      "notes": "비가 와요 (biga wayo) = 'it's raining' (literally 'rain comes')."
     },
     {
       "id": "ko-nun",
@@ -2723,7 +2722,7 @@
       "tags": [
         "weather"
       ],
-      "notes": "Two words, distinguished by vowel length: 눈ː 'snow' is long, 눈 'eye' is short."
+      "notes": "Two words, distinguished by vowel length: 눈 (nun)ː 'snow' is long, 눈 (nun) 'eye' is short."
     },
     {
       "id": "ko-bumonim",
@@ -2733,7 +2732,7 @@
         "people",
         "sino-korean"
       ],
-      "notes": "부모 = 父母 (fùmǔ) + honorific 님."
+      "notes": "부모 (bumo) = 父母 (fùmǔ) + honorific 님 (nim)."
     },
     {
       "id": "ko-halmeoni",
@@ -2804,7 +2803,7 @@
       "tags": [
         "people"
       ],
-      "notes": "男子 + 親舊. Shortened to 남친."
+      "notes": "男子 + 親舊. Shortened to 남친 (namchin)."
     },
     {
       "id": "ko-yeojachingu",
@@ -2813,7 +2812,7 @@
       "tags": [
         "people"
       ],
-      "notes": "女子 + 親舊. Shortened to 여친."
+      "notes": "女子 + 親舊. Shortened to 여친 (yeochin)."
     },
     {
       "id": "ko-sonnim",
@@ -2823,7 +2822,7 @@
         "people",
         "shopping"
       ],
-      "notes": "손 'guest' + 님. What shop staff call you."
+      "notes": "손 (son) 'guest' + 님 (nim). What shop staff call you."
     },
     {
       "id": "ko-modu",
@@ -2841,7 +2840,7 @@
       "tags": [
         "body"
       ],
-      "notes": "머리 아파요 'I have a headache'; 머리 잘랐어요 'I got a haircut'."
+      "notes": "머리 아파요 (meori apayo) 'I have a headache'; 머리 잘랐어요 (meori jallasseoyo) 'I got a haircut'."
     },
     {
       "id": "ko-eolgul",
@@ -2898,7 +2897,7 @@
       "tags": [
         "body"
       ],
-      "notes": "Homophone with 다리 'bridge'."
+      "notes": "Homophone with 다리 (dari) 'bridge'."
     },
     {
       "id": "ko-pal-arm",
@@ -2907,7 +2906,7 @@
       "tags": [
         "body"
       ],
-      "notes": "Homophone with 팔 = 八 'eight'."
+      "notes": "Homophone with 팔 (pal) = 八 'eight'."
     },
     {
       "id": "ko-bae-belly",
@@ -2925,7 +2924,7 @@
       "tags": [
         "body"
       ],
-      "notes": "목이 아파요 = 'I have a sore throat'."
+      "notes": "목이 아파요 (mogi apayo) = 'I have a sore throat'."
     },
     {
       "id": "ko-mom",
@@ -2942,7 +2941,7 @@
       "tags": [
         "body"
       ],
-      "notes": "Also 이빨 casually. Homophone with 이 = 二 'two' and 이 'this'."
+      "notes": "Also 이빨 (ippal) casually. Homophone with 이 (i) = 二 'two' and 이 (i) 'this'."
     },
     {
       "id": "ko-gamgi",
@@ -3004,7 +3003,7 @@
         "body",
         "sino-korean"
       ],
-      "notes": "熱 (rè) 'heat'. Homophone with native 열 'ten'."
+      "notes": "熱 (rè) 'heat'. Homophone with native 열 (yeol) 'ten'."
     },
     {
       "id": "ko-byeong-illness",
@@ -3014,7 +3013,7 @@
         "body",
         "sino-korean"
       ],
-      "notes": "病 (bìng). Homophone with 병 = 甁 'bottle'."
+      "notes": "病 (bìng). Homophone with 병 (byeong) = 甁 'bottle'."
     },
     {
       "id": "ko-dachida",
@@ -3024,7 +3023,7 @@
         "body",
         "verbs"
       ],
-      "notes": "Polite: 다쳐요."
+      "notes": "Polite: 다쳐요 (dachyeoyo)."
     },
     {
       "id": "ko-saek",
@@ -3036,7 +3035,7 @@
         "bound",
         "affix"
       ],
-      "notes": "色 (sè). Bound in color words: 빨간색, 회색. The free-standing noun is 색깔."
+      "notes": "色 (sè). Bound in color words: 빨간색 (ppalgansaek), 회색 (hoesaek). The free-standing noun is 색깔 (saekkkal)."
     },
     {
       "id": "ko-ppalgansaek",
@@ -3045,7 +3044,7 @@
       "tags": [
         "colors"
       ],
-      "notes": "Native 빨갛다 + 色. Adjective form: 빨간."
+      "notes": "Native 빨갛다 (ppalgata) + 色. Adjective form: 빨간 (ppalgan)."
     },
     {
       "id": "ko-paransaek",
@@ -3054,7 +3053,7 @@
       "tags": [
         "colors"
       ],
-      "notes": "Native 파랗다 + 色. Traditionally covers blue and green both."
+      "notes": "Native 파랗다 (parata) + 色. Traditionally covers blue and green both."
     },
     {
       "id": "ko-noransaek",
@@ -3063,7 +3062,7 @@
       "tags": [
         "colors"
       ],
-      "notes": "Native 노랗다 + 色."
+      "notes": "Native 노랗다 (norata) + 色."
     },
     {
       "id": "ko-choroksaek",
@@ -3073,7 +3072,7 @@
         "colors",
         "sino-korean"
       ],
-      "notes": "초록 = 草綠 (cǎolǜ) 'grass green'."
+      "notes": "초록 (chorok) = 草綠 (cǎolǜ) 'grass green'."
     },
     {
       "id": "ko-geomjeongsaek",
@@ -3082,7 +3081,7 @@
       "tags": [
         "colors"
       ],
-      "notes": "Native 검다 + 色. Also 까만색."
+      "notes": "Native 검다 (geomda) + 色. Also 까만색 (kkamansaek)."
     },
     {
       "id": "ko-huinsaek",
@@ -3091,7 +3090,7 @@
       "tags": [
         "colors"
       ],
-      "notes": "Native 희다 + 色. Also 하얀색."
+      "notes": "Native 희다 (huida) + 色. Also 하얀색 (hayansaek)."
     },
     {
       "id": "ko-hoesaek",
@@ -3111,7 +3110,7 @@
         "colors",
         "sino-korean"
       ],
-      "notes": "분홍 = 粉紅 (fěnhóng) 'powder red'."
+      "notes": "분홍 (bunhong) = 粉紅 (fěnhóng) 'powder red'."
     },
     {
       "id": "ko-bibimbap",
@@ -3120,7 +3119,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native: 비비다 'to mix' + 밥 'rice'."
+      "notes": "Native: 비비다 (bibida) 'to mix' + 밥 (bap) 'rice'."
     },
     {
       "id": "ko-bulgogi",
@@ -3129,7 +3128,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native: 불 'fire' + 고기 'meat'."
+      "notes": "Native: 불 (bul) 'fire' + 고기 (gogi) 'meat'."
     },
     {
       "id": "ko-tteokbokki",
@@ -3138,7 +3137,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native: 떡 'rice cake' + 볶다 'to stir-fry'."
+      "notes": "Native: 떡 (tteok) 'rice cake' + 볶다 (bokda) 'to stir-fry'."
     },
     {
       "id": "ko-gimbap",
@@ -3147,7 +3146,7 @@
       "tags": [
         "food"
       ],
-      "notes": "김 'seaweed' + 밥 'rice'. Pronounced 김빱."
+      "notes": "김 (gim) 'seaweed' + 밥 (bap) 'rice'. Pronounced 김빱 (gimppap)."
     },
     {
       "id": "ko-mandu",
@@ -3184,7 +3183,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Thicker and saltier than 국. 김치찌개, 된장찌개."
+      "notes": "Thicker and saltier than 국 (guk). 김치찌개 (gimchijjigae), 된장찌개 (doenjangjjigae)."
     },
     {
       "id": "ko-doenjang",
@@ -3193,7 +3192,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native 된 'thick' + 장 = 醬 (jiàng) 'paste, sauce'."
+      "notes": "Native 된 (doen) 'thick' + 장 (jang) = 醬 (jiàng) 'paste, sauce'."
     },
     {
       "id": "ko-gochujang",
@@ -3202,7 +3201,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native 고추 'chili' + 醬 (jiàng)."
+      "notes": "Native 고추 (gochu) 'chili' + 醬 (jiàng)."
     },
     {
       "id": "ko-ganjang",
@@ -3211,7 +3210,7 @@
       "tags": [
         "food"
       ],
-      "notes": "Native 간 'seasoning/saltiness' + 醬 (jiàng)."
+      "notes": "Native 간 (gan) 'seasoning/saltiness' + 醬 (jiàng)."
     },
     {
       "id": "ko-sogeum",
@@ -3256,7 +3255,7 @@
       "tags": [
         "food"
       ],
-      "notes": "양 = 洋 (yáng) 'Western' + native 파 'scallion' — i.e. the Western scallion."
+      "notes": "양 (yang) = 洋 (yáng) 'Western' + native 파 (pa) 'scallion' — i.e. the Western scallion."
     },
     {
       "id": "ko-pa",
@@ -3274,7 +3273,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "From 白菜 (báicài) 'white vegetable', via 배차."
+      "notes": "From 白菜 (báicài) 'white vegetable', via 배차 (baecha)."
     },
     {
       "id": "ko-dubu",
@@ -3304,7 +3303,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "生鮮 (shēngxiān) 'fresh raw'. A live fish is 물고기."
+      "notes": "生鮮 (shēngxiān) 'fresh raw'. A live fish is 물고기 (mulgogi)."
     },
     {
       "id": "ko-saeu",
@@ -3402,7 +3401,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "茶 (chá). Homophone with 차 = 車 'car'."
+      "notes": "茶 (chá). Homophone with 차 (cha) = 車 'car'."
     },
     {
       "id": "ko-juseu",
@@ -3450,7 +3449,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "Polite: 달아요. Modifier: 단 커피."
+      "notes": "Polite: 달아요 (darayo). Modifier: 단 커피 (dan keopi)."
     },
     {
       "id": "ko-jjada",
@@ -3460,7 +3459,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "Polite: 짜요. Also slang for 'stingy'."
+      "notes": "Polite: 짜요 (jjayo). Also slang for 'stingy'."
     },
     {
       "id": "ko-sida",
@@ -3470,7 +3469,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "Polite: 셔요."
+      "notes": "Polite: 셔요 (syeoyo)."
     },
     {
       "id": "ko-simeopda",
@@ -3480,7 +3479,7 @@
         "food",
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 싱거워요."
+      "notes": "ㅂ-irregular: 싱거워요 (singgeowoyo)."
     },
     {
       "id": "ko-doeda",
@@ -3489,7 +3488,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 돼요. 돼요? = 'does that work / is that possible?'"
+      "notes": "Polite: 돼요 (dwaeyo). 돼요 (dwaeyo)? = 'does that work / is that possible?'"
     },
     {
       "id": "ko-salda",
@@ -3498,7 +3497,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 살아요. 어디 살아요? 'where do you live?'"
+      "notes": "Polite: 살아요 (sarayo). 어디 살아요 (eodi sarayo)? 'where do you live?'"
     },
     {
       "id": "ko-utda",
@@ -3507,7 +3506,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 웃어요."
+      "notes": "Polite: 웃어요 (useoyo)."
     },
     {
       "id": "ko-ulda",
@@ -3516,7 +3515,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 울어요."
+      "notes": "Polite: 울어요 (ureoyo)."
     },
     {
       "id": "ko-yeolda",
@@ -3525,7 +3524,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 열어요."
+      "notes": "Polite: 열어요 (yeoreoyo)."
     },
     {
       "id": "ko-datda",
@@ -3534,7 +3533,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 닫아요."
+      "notes": "Polite: 닫아요 (dadayo)."
     },
     {
       "id": "ko-kyeoda",
@@ -3543,7 +3542,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 켜요."
+      "notes": "Polite: 켜요 (kyeoyo)."
     },
     {
       "id": "ko-kkeuda",
@@ -3552,7 +3551,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "ㅡ-irregular: 꺼요."
+      "notes": "ㅡ-irregular: 꺼요 (kkeoyo)."
     },
     {
       "id": "ko-anda",
@@ -3561,7 +3560,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 앉아요. 앉으세요 'please have a seat'."
+      "notes": "Polite: 앉아요 (anjayo). 앉으세요 (anjeuseyo) 'please have a seat'."
     },
     {
       "id": "ko-seoda",
@@ -3570,7 +3569,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 서요."
+      "notes": "Polite: 서요 (seoyo)."
     },
     {
       "id": "ko-deulda",
@@ -3579,7 +3578,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 들어요. Also in 힘들다, 마음에 들다 'to like'."
+      "notes": "Polite: 들어요 (deureoyo). Also in 힘들다 (himdeulda), 마음에 들다 (maeume deulda) 'to like'."
     },
     {
       "id": "ko-neota",
@@ -3588,7 +3587,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 넣어요."
+      "notes": "Polite: 넣어요 (neoeoyo)."
     },
     {
       "id": "ko-ppaeda",
@@ -3597,7 +3596,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 빼요. 얼음 빼 주세요 'no ice, please'."
+      "notes": "Polite: 빼요 (ppaeyo). 얼음 빼 주세요 (eoreum ppae juseyo) 'no ice, please'."
     },
     {
       "id": "ko-ipda",
@@ -3606,7 +3605,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 입어요. Korean uses a different verb per body part."
+      "notes": "Polite: 입어요 (ibeoyo). Korean uses a different verb per body part."
     },
     {
       "id": "ko-sinda",
@@ -3615,7 +3614,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 신어요."
+      "notes": "Polite: 신어요 (sineoyo)."
     },
     {
       "id": "ko-beotda",
@@ -3624,7 +3623,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 벗어요. You always 벗다 your shoes indoors."
+      "notes": "Polite: 벗어요 (beoseoyo). You always 벗다 (beotda) your shoes indoors."
     },
     {
       "id": "ko-ssitda",
@@ -3633,7 +3632,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 씻어요."
+      "notes": "Polite: 씻어요 (ssiseoyo)."
     },
     {
       "id": "ko-cheongsohada",
@@ -3643,7 +3642,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "청소 = 淸掃 (qīngsǎo) 'clear + sweep'."
+      "notes": "청소 (cheongso) = 淸掃 (qīngsǎo) 'clear + sweep'."
     },
     {
       "id": "ko-yorihada",
@@ -3654,7 +3653,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "요리 = 料理 (liàolǐ)."
+      "notes": "요리 (yori) = 料理 (liàolǐ)."
     },
     {
       "id": "ko-unjeonhada",
@@ -3664,7 +3663,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "운전 = 運轉 (yùnzhuǎn) 'move + revolve'."
+      "notes": "운전 (unjeon) = 運轉 (yùnzhuǎn) 'move + revolve'."
     },
     {
       "id": "ko-yeohaenghada",
@@ -3674,7 +3673,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "여행 = 旅行 (lǚxíng)."
+      "notes": "여행 (yeohaeng) = 旅行 (lǚxíng)."
     },
     {
       "id": "ko-saranghada",
@@ -3683,7 +3682,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "사랑 is native Korean. 사랑해 is the casual 'I love you'."
+      "notes": "사랑 (sarang) is native Korean. 사랑해 (saranghae) is the casual 'I love you'."
     },
     {
       "id": "ko-gyeolhonhada",
@@ -3693,7 +3692,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "결혼 = 結婚 (jiéhūn) 'tie the marriage'."
+      "notes": "결혼 (gyeolhon) = 結婚 (jiéhūn) 'tie the marriage'."
     },
     {
       "id": "ko-chwisohada",
@@ -3703,7 +3702,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "취소 = 取消 (qǔxiāo)."
+      "notes": "취소 (chwiso) = 取消 (qǔxiāo)."
     },
     {
       "id": "ko-yeyakhada",
@@ -3713,7 +3712,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "예약 = 豫約 (yùyuē) 'advance agreement'."
+      "notes": "예약 (yeyak) = 豫約 (yùyuē) 'advance agreement'."
     },
     {
       "id": "ko-jumunhada",
@@ -3724,7 +3723,7 @@
         "shopping",
         "sino-korean"
       ],
-      "notes": "주문 = 注文 (zhùwén), via Japanese 注文 (chūmon)."
+      "notes": "주문 (jumun) = 注文 (zhùwén), via Japanese 注文 (chūmon)."
     },
     {
       "id": "ko-seolmyeonghada",
@@ -3734,7 +3733,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "설명 = 說明 (shuōmíng)."
+      "notes": "설명 (seolmyeong) = 說明 (shuōmíng)."
     },
     {
       "id": "ko-dowajuda",
@@ -3743,7 +3742,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "도와주세요 = 'please help me'."
+      "notes": "도와주세요 (dowajuseyo) = 'please help me'."
     },
     {
       "id": "ko-mureoboda",
@@ -3752,7 +3751,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "묻다 'to ask' (ㄷ-irregular) + 보다 'to try'."
+      "notes": "묻다 (mutda) 'to ask' (ㄷ-irregular) + 보다 (boda) 'to try'."
     },
     {
       "id": "ko-daedaphada",
@@ -3762,7 +3761,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "대답 = 對答 (duìdá)."
+      "notes": "대답 (daedap) = 對答 (duìdá)."
     },
     {
       "id": "ko-ijeobeorida",
@@ -3771,7 +3770,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "잊다 + 버리다 'to end up doing'."
+      "notes": "잊다 (itda) + 버리다 (beorida) 'to end up doing'."
     },
     {
       "id": "ko-gieokhada",
@@ -3781,7 +3780,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "기억 = 記憶 (jìyì)."
+      "notes": "기억 (gieok) = 記憶 (jìyì)."
     },
     {
       "id": "ko-bonaeda",
@@ -3790,7 +3789,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 보내요. Also 'to spend' time."
+      "notes": "Polite: 보내요 (bonaeyo). Also 'to spend' time."
     },
     {
       "id": "ko-nagada",
@@ -3799,7 +3798,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "나다 'to exit' + 가다."
+      "notes": "나다 (nada) 'to exit' + 가다 (gada)."
     },
     {
       "id": "ko-deureogada",
@@ -3808,7 +3807,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "들다 + 가다. 들어오다 = 'to come in'."
+      "notes": "들다 (deulda) + 가다 (gada). 들어오다 (deureooda) = 'to come in'."
     },
     {
       "id": "ko-doragada",
@@ -3817,7 +3816,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "돌다 'to turn' + 가다."
+      "notes": "돌다 (dolda) 'to turn' + 가다 (gada)."
     },
     {
       "id": "ko-geollida",
@@ -3826,7 +3825,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "얼마나 걸려요? 'how long does it take?'"
+      "notes": "얼마나 걸려요 (eolmana geollyeoyo)? 'how long does it take?'"
     },
     {
       "id": "ko-swida",
@@ -3835,7 +3834,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 쉬어요. 푹 쉬세요 'get some good rest'."
+      "notes": "Polite: 쉬어요 (swieoyo). 푹 쉬세요 (puk swiseyo) 'get some good rest'."
     },
     {
       "id": "ko-nollada",
@@ -3844,7 +3843,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 놀라요. Don't confuse with 놀다 'to hang out'."
+      "notes": "Polite: 놀라요 (nollayo). Don't confuse with 놀다 (nolda) 'to hang out'."
     },
     {
       "id": "ko-hwanada",
@@ -3854,7 +3853,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "화 = 火 (huǒ) 'fire' + 나다 'to arise'."
+      "notes": "화 (hwa) = 火 (huǒ) 'fire' + 나다 (nada) 'to arise'."
     },
     {
       "id": "ko-chukahada",
@@ -3864,7 +3863,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "축하 = 祝賀 (zhùhè). Pronounced 추카하다."
+      "notes": "축하 (chuka) = 祝賀 (zhùhè)."
     },
     {
       "id": "ko-geokjeonghada",
@@ -3873,7 +3872,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "걱정하지 마세요 = 'don't worry'."
+      "notes": "걱정하지 마세요 (geokjeonghaji maseyo) = 'don't worry'."
     },
     {
       "id": "ko-ihaehada",
@@ -3883,7 +3882,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "이해 = 理解 (lǐjiě)."
+      "notes": "이해 (ihae) = 理解 (lǐjiě)."
     },
     {
       "id": "ko-yeonseuphada",
@@ -3893,7 +3892,7 @@
         "verbs",
         "sino-korean"
       ],
-      "notes": "연습 = 練習 (liànxí)."
+      "notes": "연습 (yeonseup) = 練習 (liànxí)."
     },
     {
       "id": "ko-goreuda",
@@ -3902,7 +3901,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "르-irregular: 골라요."
+      "notes": "르 (reu)-irregular: 골라요 (gollayo)."
     },
     {
       "id": "ko-bakkuda",
@@ -3912,7 +3911,7 @@
         "verbs",
         "shopping"
       ],
-      "notes": "Polite: 바꿔요. 바꿔 주세요 'can I exchange this'."
+      "notes": "Polite: 바꿔요 (bakkwoyo). 바꿔 주세요 (bakkwo juseyo) 'can I exchange this'."
     },
     {
       "id": "ko-ireobeorida",
@@ -3921,7 +3920,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "잃다 + 버리다."
+      "notes": "잃다 (ilta) + 버리다 (beorida)."
     },
     {
       "id": "ko-mandeulda",
@@ -3930,7 +3929,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 만들어요."
+      "notes": "Polite: 만들어요 (mandeureoyo)."
     },
     {
       "id": "ko-jukda",
@@ -3939,7 +3938,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 죽어요. Also a slang intensifier: 배고파 죽겠어 'I'm starving to death'."
+      "notes": "Polite: 죽어요 (jugeoyo). Also a slang intensifier: 배고파 죽겠어 (baegopa jukgesseo) 'I'm starving to death'."
     },
     {
       "id": "ko-gareuchida",
@@ -3948,7 +3947,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 가르쳐요. Easily confused with 가리키다 'to point at'."
+      "notes": "Polite: 가르쳐요 (gareuchyeoyo). Easily confused with 가리키다 (garikida) 'to point at'."
     },
     {
       "id": "ko-gilda",
@@ -3957,7 +3956,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 길어요."
+      "notes": "Polite: 길어요 (gireoyo)."
     },
     {
       "id": "ko-jjalda",
@@ -3966,7 +3965,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 짧아요, pronounced 짤바요."
+      "notes": "Polite: 짧아요 (jjalbayo)."
     },
     {
       "id": "ko-nopda",
@@ -3975,7 +3974,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 높아요. For a tall person use 키가 크다."
+      "notes": "Polite: 높아요 (nopayo). For a tall person use 키가 크다 (kiga keuda)."
     },
     {
       "id": "ko-natda",
@@ -3984,7 +3983,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 낮아요."
+      "notes": "Polite: 낮아요 (najayo)."
     },
     {
       "id": "ko-ppareuda",
@@ -3993,7 +3992,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "르-irregular: 빨라요."
+      "notes": "르 (reu)-irregular: 빨라요 (ppallayo)."
     },
     {
       "id": "ko-neurida",
@@ -4002,7 +4001,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 느려요."
+      "notes": "Polite: 느려요 (neuryeoyo)."
     },
     {
       "id": "ko-mugeopda",
@@ -4011,7 +4010,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 무거워요."
+      "notes": "ㅂ-irregular: 무거워요 (mugeowoyo)."
     },
     {
       "id": "ko-gabyeopda",
@@ -4020,7 +4019,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 가벼워요."
+      "notes": "ㅂ-irregular: 가벼워요 (gabyeowoyo)."
     },
     {
       "id": "ko-kkaekkeuthada",
@@ -4029,7 +4028,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 깨끗해요."
+      "notes": "Polite: 깨끗해요 (kkaekkeuthaeyo)."
     },
     {
       "id": "ko-deoreopda",
@@ -4038,7 +4037,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 더러워요."
+      "notes": "ㅂ-irregular: 더러워요 (deoreowoyo)."
     },
     {
       "id": "ko-joyonghada",
@@ -4047,7 +4046,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 조용해요."
+      "notes": "Polite: 조용해요 (joyonghaeyo)."
     },
     {
       "id": "ko-sikkeureopda",
@@ -4056,7 +4055,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 시끄러워요."
+      "notes": "ㅂ-irregular: 시끄러워요 (sikkeureowoyo)."
     },
     {
       "id": "ko-bakda",
@@ -4065,7 +4064,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 밝아요, pronounced 발가요."
+      "notes": "Polite: 밝아요 (balgayo)."
     },
     {
       "id": "ko-eodupda",
@@ -4074,7 +4073,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 어두워요."
+      "notes": "ㅂ-irregular: 어두워요 (eoduwoyo)."
     },
     {
       "id": "ko-jeomda",
@@ -4083,7 +4082,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 젊어요, pronounced 절머요."
+      "notes": "Polite: 젊어요 (jeolmeoyo)."
     },
     {
       "id": "ko-oraedoeda",
@@ -4092,7 +4091,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "오래 'long time' + 되다."
+      "notes": "오래 (orae) 'long time' + 되다 (doeda)."
     },
     {
       "id": "ko-pyeonhada",
@@ -4102,7 +4101,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "편 = 便 (biàn) 'convenient'."
+      "notes": "편 (pyeon) = 便 (biàn) 'convenient'."
     },
     {
       "id": "ko-bulpyeonhada",
@@ -4112,7 +4111,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "不便 (bùbiàn). 불- = 不 negates dozens of Sino-Korean words."
+      "notes": "不便 (bùbiàn). 불 (bul)- = 不 negates dozens of Sino-Korean words."
     },
     {
       "id": "ko-wiheomhada",
@@ -4122,7 +4121,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "위험 = 危險 (wēixiǎn)."
+      "notes": "위험 (wiheom) = 危險 (wēixiǎn)."
     },
     {
       "id": "ko-anjeonhada",
@@ -4132,7 +4131,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "안전 = 安全 (ānquán)."
+      "notes": "안전 (anjeon) = 安全 (ānquán)."
     },
     {
       "id": "ko-yumyeonghada",
@@ -4142,7 +4141,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "유명 = 有名 (yǒumíng) 'to have a name'."
+      "notes": "유명 (yumyeong) = 有名 (yǒumíng) 'to have a name'."
     },
     {
       "id": "ko-teukbyeolhada",
@@ -4152,7 +4151,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "특별 = 特別 (tèbié)."
+      "notes": "특별 (teukbyeol) = 特別 (tèbié)."
     },
     {
       "id": "ko-jungyohada",
@@ -4162,7 +4161,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "중요 = 重要 (zhòngyào)."
+      "notes": "중요 (jungyo) = 重要 (zhòngyào)."
     },
     {
       "id": "ko-isanghada",
@@ -4172,7 +4171,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "이상 = 異常 (yìcháng) 'different from normal'."
+      "notes": "이상 (isang) = 異常 (yìcháng) 'different from normal'."
     },
     {
       "id": "ko-gwiyeopda",
@@ -4181,7 +4180,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 귀여워요."
+      "notes": "ㅂ-irregular: 귀여워요 (gwiyeowoyo)."
     },
     {
       "id": "ko-jalsaenggida",
@@ -4190,7 +4189,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Usually said as 잘생겼어요 — past form, present meaning."
+      "notes": "Usually said as 잘생겼어요 (jalsaenggyeosseoyo) — past form, present meaning."
     },
     {
       "id": "ko-chinjeolhada",
@@ -4200,7 +4199,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "친절 = 親切 (qīnqiè)."
+      "notes": "친절 (chinjeol) = 親切 (qīnqiè)."
     },
     {
       "id": "ko-chakhada",
@@ -4218,7 +4217,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 똑똑해요."
+      "notes": "Polite: 똑똑해요 (ttokttokhaeyo)."
     },
     {
       "id": "ko-simsimhada",
@@ -4227,7 +4226,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 심심해요."
+      "notes": "Polite: 심심해요 (simsimhaeyo)."
     },
     {
       "id": "ko-gunggeumhada",
@@ -4236,7 +4235,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 궁금해요."
+      "notes": "Polite: 궁금해요 (gunggeumhaeyo)."
     },
     {
       "id": "ko-museopda",
@@ -4245,7 +4244,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅂ-irregular: 무서워요."
+      "notes": "ㅂ-irregular: 무서워요 (museowoyo)."
     },
     {
       "id": "ko-seulpeuda",
@@ -4254,7 +4253,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅡ-irregular: 슬퍼요."
+      "notes": "ㅡ-irregular: 슬퍼요 (seulpeoyo)."
     },
     {
       "id": "ko-gippeuda",
@@ -4263,7 +4262,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "ㅡ-irregular: 기뻐요."
+      "notes": "ㅡ-irregular: 기뻐요 (gippeoyo)."
     },
     {
       "id": "ko-gatda",
@@ -4272,7 +4271,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 같아요. Also builds -는 것 같아요 'I think that...'."
+      "notes": "Polite: 같아요 (gatayo). Also builds -는 것 같아요 (neun geot gatayo) 'I think that...'."
     },
     {
       "id": "ko-dareuda",
@@ -4281,7 +4280,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "르-irregular: 달라요."
+      "notes": "르 (reu)-irregular: 달라요 (dallayo)."
     },
     {
       "id": "ko-jjajeungnada",
@@ -4291,7 +4290,7 @@
         "adjectives",
         "slang"
       ],
-      "notes": "짜증 'irritation' + 나다. Extremely common complaint."
+      "notes": "짜증 (jjajeung) 'irritation' + 나다 (nada). Extremely common complaint."
     },
     {
       "id": "ko-nyeon",
@@ -4304,7 +4303,7 @@
         "bound",
         "counter"
       ],
-      "notes": "年 (nián). Takes Sino numbers: 이천이십육 년."
+      "notes": "年 (nián). Takes Sino numbers: 이천이십육 년 (icheonisibyuk nyeon)."
     },
     {
       "id": "ko-wol",
@@ -4317,7 +4316,7 @@
         "bound",
         "counter"
       ],
-      "notes": "月 (yuè). 일월 Jan, 이월 Feb... 시월 Oct and 유월 Jun drop a sound."
+      "notes": "月 (yuè). 일월 (irwol) Jan, 이월 (iwol) Feb... 시월 (siwol) Oct and 유월 (yuwol) Jun drop a sound."
     },
     {
       "id": "ko-il-day",
@@ -4330,7 +4329,7 @@
         "bound",
         "counter"
       ],
-      "notes": "日 (rì). 시월 삼일 = October 3rd."
+      "notes": "日 (rì). 시월 삼일 (siwol samil) = October 3rd."
     },
     {
       "id": "ko-ju",
@@ -4342,7 +4341,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "週 (zhōu). Bound: 이번 주 'this week'. The free word for 'a week' is 일주일."
+      "notes": "週 (zhōu). Bound: 이번 주 (ibeon ju) 'this week'. The free word for 'a week' is 일주일 (iljuil)."
     },
     {
       "id": "ko-dal-month",
@@ -4351,7 +4350,7 @@
       "tags": [
         "time"
       ],
-      "notes": "Native Korean, also 'moon'. 세 달 = three months (native numbers)."
+      "notes": "Native Korean, also 'moon'. 세 달 (se dal) = three months (native numbers)."
     },
     {
       "id": "ko-haru",
@@ -4369,7 +4368,7 @@
         "time",
         "sino-korean"
       ],
-      "notes": "每日 (měirì). 매- = 每 'every': 매주, 매년, 매달."
+      "notes": "每日 (měirì). 매 (mae)- = 每 'every': 매주 (maeju), 매년 (maenyeon), 매달 (maedal)."
     },
     {
       "id": "ko-yojeum",
@@ -4378,7 +4377,7 @@
       "tags": [
         "time"
       ],
-      "notes": "요즘 어때요? = 'how've you been lately?'"
+      "notes": "요즘 어때요 (yojeum eottaeyo)? = 'how've you been lately?'"
     },
     {
       "id": "ko-cheoeum",
@@ -4387,7 +4386,7 @@
       "tags": [
         "time"
       ],
-      "notes": "처음 뵙겠습니다 = formal 'nice to meet you'."
+      "notes": "처음 뵙겠습니다 (cheoeum boepgetseumnida) = formal 'nice to meet you'."
     },
     {
       "id": "ko-majimak",
@@ -4404,7 +4403,7 @@
       "tags": [
         "time"
       ],
-      "notes": "다음에 봐요 = 'see you next time'."
+      "notes": "다음에 봐요 (daeume bwayo) = 'see you next time'."
     },
     {
       "id": "ko-jeon",
@@ -4416,7 +4415,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "前 (qián). 삼 년 전 'three years ago'."
+      "notes": "前 (qián). 삼 년 전 (sam nyeon jeon) 'three years ago'."
     },
     {
       "id": "ko-hu",
@@ -4428,7 +4427,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "後 (hòu). 한 시간 후 'in one hour'."
+      "notes": "後 (hòu). 한 시간 후 (han sigan hu) 'in one hour'."
     },
     {
       "id": "ko-ojeon",
@@ -4467,7 +4466,7 @@
         "time",
         "sino-korean"
       ],
-      "notes": "生日 (shēngrì). 생일 축하해요 = 'happy birthday'."
+      "notes": "生日 (shēngrì). 생일 축하해요 (saengil chukahaeyo) = 'happy birthday'."
     },
     {
       "id": "ko-hyuga",
@@ -4558,7 +4557,7 @@
         "places",
         "sino-korean"
       ],
-      "notes": "警察署 (jǐngcháshǔ). 경찰 alone = 'police'."
+      "notes": "警察署 (jǐngcháshǔ). 경찰 (gyeongchal) alone = 'police'."
     },
     {
       "id": "ko-daehakgyo",
@@ -4587,7 +4586,7 @@
       "tags": [
         "places"
       ],
-      "notes": "쪽 = 'side, direction'."
+      "notes": "쪽 (jjok) = 'side, direction'."
     },
     {
       "id": "ko-oreunjjok",
@@ -4604,7 +4603,7 @@
       "tags": [
         "places"
       ],
-      "notes": "책상 위에 = 'on the desk'."
+      "notes": "책상 위에 (chaeksang wie) = 'on the desk'."
     },
     {
       "id": "ko-arae",
@@ -4613,7 +4612,7 @@
       "tags": [
         "places"
       ],
-      "notes": "밑 is the more common spoken equivalent."
+      "notes": "밑 (mit) is the more common spoken equivalent."
     },
     {
       "id": "ko-ap",
@@ -4622,7 +4621,7 @@
       "tags": [
         "places"
       ],
-      "notes": "역 앞에서 만나요 'let's meet in front of the station'."
+      "notes": "역 앞에서 만나요 (yeok apeseo mannayo) 'let's meet in front of the station'."
     },
     {
       "id": "ko-dwi",
@@ -4647,7 +4646,7 @@
       "tags": [
         "places"
       ],
-      "notes": "Also 'relationship': 사이가 좋아요 'they get along'."
+      "notes": "Also 'relationship': 사이가 좋아요 (saiga joayo) 'they get along'."
     },
     {
       "id": "ko-gicha",
@@ -4677,7 +4676,7 @@
         "places",
         "sino-korean"
       ],
-      "notes": "自動車 (zìdòngchē) 'self-moving vehicle'. Casually just 차 = 車."
+      "notes": "自動車 (zìdòngchē) 'self-moving vehicle'. Casually just 차 (cha) = 車."
     },
     {
       "id": "ko-bihaenggi",
@@ -4820,7 +4819,7 @@
         "slang",
         "sino-korean"
       ],
-      "notes": "約束 (yuēshù) 'bind an agreement', via Japanese 約束 (yakusoku). 약속 있어요 = 'I have plans'."
+      "notes": "約束 (yuēshù) 'bind an agreement', via Japanese 約束 (yakusoku). 약속 있어요 (yaksok isseoyo) = 'I have plans'."
     },
     {
       "id": "ko-jilmun",
@@ -4840,7 +4839,7 @@
         "emotions",
         "sino-korean"
       ],
-      "notes": "氣分 (qìfēn), via Japanese 気分 (kibun). 기분 좋아요 = 'I feel good'."
+      "notes": "氣分 (qìfēn), via Japanese 気分 (kibun). 기분 좋아요 (gibun joayo) = 'I feel good'."
     },
     {
       "id": "ko-maeum",
@@ -4849,7 +4848,7 @@
       "tags": [
         "emotions"
       ],
-      "notes": "Native Korean. 마음에 들어요 = 'I like it'."
+      "notes": "Native Korean. 마음에 들어요 (maeume deureoyo) = 'I like it'."
     },
     {
       "id": "ko-sarang",
@@ -4877,7 +4876,7 @@
         "emotions",
         "loanword"
       ],
-      "notes": "From English 'stress'. 스트레스 받아요 = 'I'm stressed'."
+      "notes": "From English 'stress'. 스트레스 받아요 (seuteureseu badayo) = 'I'm stressed'."
     },
     {
       "id": "ko-geokjeong",
@@ -4894,7 +4893,7 @@
       "tags": [
         "nature"
       ],
-      "notes": "Homophone with the counter 개 = 個. As a prefix it's a vulgar intensifier."
+      "notes": "Homophone with the counter 개 (gae) = 個. As a prefix it's a vulgar intensifier."
     },
     {
       "id": "ko-gangaji",
@@ -4920,7 +4919,7 @@
       "tags": [
         "nature"
       ],
-      "notes": "Homophone with 새 'new'."
+      "notes": "Homophone with 새 (sae) 'new'."
     },
     {
       "id": "ko-kkot",
@@ -4928,8 +4927,7 @@
       "back": "꽃 (kkot)",
       "tags": [
         "nature"
-      ],
-      "notes": "Pronounced 꼳."
+      ]
     },
     {
       "id": "ko-namu",
@@ -4999,7 +4997,7 @@
         "nature",
         "weather"
       ],
-      "notes": "바람이 불어요 = 'it's windy'."
+      "notes": "바람이 불어요 (barami bureoyo) = 'it's windy'."
     },
     {
       "id": "ko-gureum",
@@ -5066,8 +5064,7 @@
       "back": "부엌 (bueok)",
       "tags": [
         "places"
-      ],
-      "notes": "Pronounced 부억."
+      ]
     },
     {
       "id": "ko-naengjanggo",
@@ -5077,7 +5074,7 @@
         "objects",
         "sino-korean"
       ],
-      "notes": "冷藏庫 (lěngcánggù) 'cold storage warehouse'. Shortened to 냉장고 → 냉장."
+      "notes": "冷藏庫 (lěngcánggù) 'cold storage warehouse'. Shortened to 냉장고 (naengjanggo) → 냉장 (naengjang)."
     },
     {
       "id": "ko-setakgi",
@@ -5106,7 +5103,7 @@
       "tags": [
         "objects"
       ],
-      "notes": "열다 'to open' + 쇠 'metal'."
+      "notes": "열다 (yeolda) 'to open' + 쇠 (soe) 'metal'."
     },
     {
       "id": "ko-usan",
@@ -5183,7 +5180,7 @@
       "tags": [
         "basics"
       ],
-      "notes": "Contraction of 이것. 이거 얼마예요? is how you buy anything."
+      "notes": "Contraction of 이것 (igeot). 이거 얼마예요 (igeo eolmayeyo)? is how you buy anything."
     },
     {
       "id": "ko-geugeo",
@@ -5192,7 +5189,7 @@
       "tags": [
         "basics"
       ],
-      "notes": "From 그것."
+      "notes": "From 그것 (geugeot)."
     },
     {
       "id": "ko-jeogeo",
@@ -5201,7 +5198,7 @@
       "tags": [
         "basics"
       ],
-      "notes": "From 저것."
+      "notes": "From 저것 (jeogeot)."
     },
     {
       "id": "ko-museun",
@@ -5213,7 +5210,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "Always before a noun: 무슨 색이에요?"
+      "notes": "Always before a noun: 무슨 색이에요 (museun saegieyo)?"
     },
     {
       "id": "ko-eotteon",
@@ -5235,7 +5232,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "Modifier form of 다르다."
+      "notes": "Modifier form of 다르다 (dareuda)."
     },
     {
       "id": "ko-jaju",
@@ -5271,7 +5268,7 @@
         "adverbs",
         "sino-korean"
       ],
-      "notes": "絶對 (juéduì) 'absolute'. Used with a negative: 절대 안 해요."
+      "notes": "絶對 (juéduì) 'absolute'. Used with a negative: 절대 안 해요 (jeoldae an haeyo)."
     },
     {
       "id": "ko-byeollo",
@@ -5281,7 +5278,7 @@
         "adverbs",
         "sino-korean"
       ],
-      "notes": "별 = 別 (bié) 'separate'. Always paired with a negative: 별로 안 좋아요."
+      "notes": "별 (byeol) = 別 (bié) 'separate'. Always paired with a negative: 별로 안 좋아요 (byeollo an joayo)."
     },
     {
       "id": "ko-yeoksi",
@@ -5291,7 +5288,7 @@
         "adverbs",
         "sino-korean"
       ],
-      "notes": "亦是 (yìshì). Also a standalone compliment: 역시! 'I knew you'd deliver'."
+      "notes": "亦是 (yìshì). Also a standalone compliment: 역시 (yeoksi)! 'I knew you'd deliver'."
     },
     {
       "id": "ko-hoksi",
@@ -5301,7 +5298,7 @@
         "adverbs",
         "sino-korean"
       ],
-      "notes": "或是 (huòshì). Softens any question: 혹시 시간 있어요?"
+      "notes": "或是 (huòshì). Softens any question: 혹시 시간 있어요 (hoksi sigan isseoyo)?"
     },
     {
       "id": "ko-miri",
@@ -5328,7 +5325,7 @@
         "adverbs",
         "time"
       ],
-      "notes": "Shorter horizon than 나중에."
+      "notes": "Shorter horizon than 나중에 (najunge)."
     },
     {
       "id": "ko-yeolsimhi",
@@ -5338,7 +5335,7 @@
         "adverbs",
         "sino-korean"
       ],
-      "notes": "열심 = 熱心 (rèxīn) 'hot heart'. 열심히 할게요 'I'll work hard'."
+      "notes": "열심 (yeolsim) = 熱心 (rèxīn) 'hot heart'. 열심히 할게요 (yeolsimhi halgeyo) 'I'll work hard'."
     },
     {
       "id": "ko-geureom",
@@ -5357,7 +5354,7 @@
         "adverbs",
         "slang"
       ],
-      "notes": "Casual. Polite version: 그래요."
+      "notes": "Casual. Polite version: 그래요 (geuraeyo)."
     },
     {
       "id": "ko-majayo",
@@ -5366,7 +5363,7 @@
       "tags": [
         "basics"
       ],
-      "notes": "From 맞다 'to be correct'."
+      "notes": "From 맞다 (matda) 'to be correct'."
     },
     {
       "id": "ko-eotteokhae",
@@ -5375,7 +5372,7 @@
       "tags": [
         "slang"
       ],
-      "notes": "Contraction of 어떻게 해. Pure panic/sympathy expression."
+      "notes": "Contraction of 어떻게 해 (eotteoke hae). Pure panic/sympathy expression."
     },
     {
       "id": "ko-michyeotda",
@@ -5384,7 +5381,7 @@
       "tags": [
         "slang"
       ],
-      "notes": "From 미치다. 미쳤어? = 'are you nuts?'; also a compliment for something amazing."
+      "notes": "From 미치다 (michida). 미쳤어 (michyeosseo)? = 'are you nuts?'; also a compliment for something amazing."
     },
     {
       "id": "ko-oraenmanieyo",
@@ -5394,7 +5391,7 @@
         "greetings",
         "slang"
       ],
-      "notes": "오랜만 'long interval'. Casual: 오랜만이야."
+      "notes": "오랜만 (oraenman) 'long interval'. Casual: 오랜만이야 (oraenmaniya)."
     },
     {
       "id": "ko-jal-jinaesseoyo",
@@ -5403,7 +5400,7 @@
       "tags": [
         "greetings"
       ],
-      "notes": "지내다 'to get along, spend time'."
+      "notes": "지내다 (jinaeda) 'to get along, spend time'."
     },
     {
       "id": "ko-sugohasyeotseoyo",
@@ -5413,7 +5410,7 @@
         "greetings",
         "sino-korean"
       ],
-      "notes": "수고 = 受苦 (shòukǔ) 'to endure hardship'. Said when leaving work or ending a task."
+      "notes": "수고 (sugo) = 受苦 (shòukǔ) 'to endure hardship'. Said when leaving work or ending a task."
     },
     {
       "id": "ko-sseom",
@@ -5423,7 +5420,7 @@
         "slang",
         "loanword"
       ],
-      "notes": "Clipped from English 'something'. 썸 타다 = 'to have a thing going'."
+      "notes": "Clipped from English 'something'. 썸 타다 (sseom tada) = 'to have a thing going'."
     },
     {
       "id": "ko-meokbang",
@@ -5432,7 +5429,7 @@
       "tags": [
         "slang"
       ],
-      "notes": "먹다 'eat' + 방 from 放送 (fàngsòng) 'broadcast'. Korean coinage now used worldwide."
+      "notes": "먹다 (meokda) 'eat' + 방 (bang) from 放送 (fàngsòng) 'broadcast'. Korean coinage now used worldwide."
     },
     {
       "id": "ko-chimaek",
@@ -5442,7 +5439,7 @@
         "slang",
         "food"
       ],
-      "notes": "치킨 + 맥주. A cultural institution."
+      "notes": "치킨 (chikin) + 맥주 (maekju). A cultural institution."
     },
     {
       "id": "ko-bangsong",
@@ -5462,7 +5459,7 @@
         "slang",
         "sino-korean"
       ],
-      "notes": "韓流 (hánliú) 'Korean flow'. Pronounced 할류."
+      "notes": "韓流 (hánliú) 'Korean flow'."
     },
     {
       "id": "ko-oesikhada",
@@ -5472,7 +5469,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "외식 = 外食 (wàishí) 'outside eating'."
+      "notes": "외식 (oesik) = 外食 (wàishí) 'outside eating'."
     },
     {
       "id": "ko-ppaejida",
@@ -5482,7 +5479,7 @@
         "verbs",
         "slang"
       ],
-      "notes": "Literally 'to fall in'. 케이팝에 빠졌어요 'I've fallen for K-pop'."
+      "notes": "Literally 'to fall in'. 케이팝에 빠졌어요 (keipabe ppajyeosseoyo) 'I've fallen for K-pop'."
     },
     {
       "id": "ko-deo",
@@ -5492,7 +5489,7 @@
         "adverbs",
         "basics"
       ],
-      "notes": "더 주세요 'more, please'. Builds comparatives: A보다 더 좋아요."
+      "notes": "더 주세요 (deo juseyo) 'more, please'. Builds comparatives: A보다 더 좋아요 (boda deo joayo)."
     },
     {
       "id": "ko-deol",
@@ -5501,7 +5498,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Opposite of 더. 덜 맵게 해 주세요 'make it less spicy'."
+      "notes": "Opposite of 더 (deo). 덜 맵게 해 주세요 (deol maepge hae juseyo) 'make it less spicy'."
     },
     {
       "id": "ko-jal",
@@ -5511,7 +5508,7 @@
         "adverbs",
         "basics"
       ],
-      "notes": "잘 해요 'you do it well'. Also in 잘 먹었습니다, 잘 자요, 잘 지냈어요."
+      "notes": "잘 해요 (jal haeyo) 'you do it well'. Also in 잘 먹었습니다 (jal meogeotseumnida), 잘 자요 (jal jayo), 잘 지냈어요 (jal jinaesseoyo)."
     },
     {
       "id": "ko-mot",
@@ -5523,7 +5520,7 @@
         "bound",
         "preverb"
       ],
-      "notes": "Goes before the verb: 못 가요 'I can't go'. 안 가요 = 'I'm not going' (won't)."
+      "notes": "Goes before the verb: 못 가요 (mot gayo) 'I can't go'. 안 가요 (an gayo) = 'I'm not going' (won't)."
     },
     {
       "id": "ko-an-neg",
@@ -5535,7 +5532,7 @@
         "bound",
         "preverb"
       ],
-      "notes": "안 먹어요 'I don't eat it'. Homophone with 안 'inside'."
+      "notes": "안 먹어요 (an meogeoyo) 'I don't eat it'. Homophone with 안 (an) 'inside'."
     },
     {
       "id": "ko-dasi",
@@ -5545,7 +5542,7 @@
         "adverbs",
         "basics"
       ],
-      "notes": "다시 말해 주세요 'please say that again' — your lifeline as a beginner."
+      "notes": "다시 말해 주세요 (dasi malhae juseyo) 'please say that again' — your lifeline as a beginner."
     },
     {
       "id": "ko-jom",
@@ -5555,7 +5552,7 @@
         "adverbs",
         "basics"
       ],
-      "notes": "Contraction of 조금. Softens any request: 물 좀 주세요."
+      "notes": "Contraction of 조금 (jogeum). Softens any request: 물 좀 주세요 (mul jom juseyo)."
     },
     {
       "id": "ko-aju",
@@ -5564,7 +5561,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Neutral intensifier. 너무 is stronger and more colloquial."
+      "notes": "Neutral intensifier. 너무 (neomu) is stronger and more colloquial."
     },
     {
       "id": "ko-doege",
@@ -5574,7 +5571,7 @@
         "adverbs",
         "slang"
       ],
-      "notes": "Casual intensifier: 되게 맛있어요."
+      "notes": "Casual intensifier: 되게 맛있어요 (doege masisseoyo)."
     },
     {
       "id": "ko-eomcheong",
@@ -5592,7 +5589,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Strengthens comparisons: 이게 훨씬 좋아요."
+      "notes": "Strengthens comparisons: 이게 훨씬 좋아요 (ige hwolssin joayo)."
     },
     {
       "id": "ko-gajang",
@@ -5601,7 +5598,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "Native equivalent of 제일 (第一)."
+      "notes": "Native equivalent of 제일 (jeil) (第一)."
     },
     {
       "id": "ko-meonjeo",
@@ -5610,7 +5607,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "먼저 가세요 'go ahead'."
+      "notes": "먼저 가세요 (meonjeo gaseyo) 'go ahead'."
     },
     {
       "id": "ko-ije",
@@ -5620,7 +5617,7 @@
         "adverbs",
         "time"
       ],
-      "notes": "지금 = 'at this moment'; 이제 = 'as of now, from here on'."
+      "notes": "지금 (jigeum) = 'at this moment'; 이제 (ije) = 'as of now, from here on'."
     },
     {
       "id": "ko-baro",
@@ -5629,7 +5626,7 @@
       "tags": [
         "adverbs"
       ],
-      "notes": "바로 앞에 'right in front'."
+      "notes": "바로 앞에 (baro ape) 'right in front'."
     },
     {
       "id": "ko-gyesok",
@@ -5665,7 +5662,7 @@
         "adverbs",
         "time"
       ],
-      "notes": "오래 기다렸어요 'I waited a long time'."
+      "notes": "오래 기다렸어요 (orae gidaryeosseoyo) 'I waited a long time'."
     },
     {
       "id": "ko-teukhi",
@@ -5675,7 +5672,7 @@
         "adverbs",
         "sino-korean"
       ],
-      "notes": "특 = 特 (tè) 'special'."
+      "notes": "특 (teuk) = 特 (tè) 'special'."
     },
     {
       "id": "ko-jeongdo",
@@ -5687,7 +5684,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "程度 (chéngdù). 삼십 분 정도 'about 30 minutes'."
+      "notes": "程度 (chéngdù). 삼십 분 정도 (samsip bun jeongdo) 'about 30 minutes'."
     },
     {
       "id": "ko-jjeum",
@@ -5699,7 +5696,7 @@
         "bound",
         "affix"
       ],
-      "notes": "Attaches directly: 세 시쯤 'around 3'."
+      "notes": "Attaches directly: 세 시쯤 (se sijjeum) 'around 3'."
     },
     {
       "id": "ko-dongan",
@@ -5710,7 +5707,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "일 년 동안 'for one year'."
+      "notes": "일 년 동안 (il nyeon dongan) 'for one year'."
     },
     {
       "id": "ko-ttaemune",
@@ -5721,7 +5718,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "Follows a noun: 비 때문에 'because of the rain'."
+      "notes": "Follows a noun: 비 때문에 (bi ttaemune) 'because of the rain'."
     },
     {
       "id": "ko-i-this",
@@ -5732,7 +5729,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "이 사람 'this person'. 이/그/저 is the same three-way split as 여기/거기/저기."
+      "notes": "이 사람 (i saram) 'this person'. 이 (i)/그 (geu)/저 (jeo) is the same three-way split as 여기 (yeogi)/거기 (geogi)/저기 (jeogi)."
     },
     {
       "id": "ko-geu-that",
@@ -5743,7 +5740,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "그 사람 'that person'. Also 'he/she' in narration."
+      "notes": "그 사람 (geu saram) 'that person'. Also 'he/she' in narration."
     },
     {
       "id": "ko-jeo-that",
@@ -5754,7 +5751,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "저 사람 'that person over there'. Homophone with 저 'I' (humble)."
+      "notes": "저 사람 (jeo saram) 'that person over there'. Homophone with 저 (jeo) 'I' (humble)."
     },
     {
       "id": "ko-ssi",
@@ -5766,7 +5763,7 @@
         "bound",
         "affix"
       ],
-      "notes": "氏 (shì) 'clan'. Attaches to a given name: 민수 씨. Never use it about yourself."
+      "notes": "氏 (shì) 'clan'. Attaches to a given name: 민수 씨 (minsu ssi). Never use it about yourself."
     },
     {
       "id": "ko-bun-person",
@@ -5778,7 +5775,7 @@
         "bound",
         "counter"
       ],
-      "notes": "Native honorific counter. 몇 분이세요? = 'how many in your party?' Compare plain 명."
+      "notes": "Native honorific counter. 몇 분이세요 (myeot buniseyo)? = 'how many in your party?' Compare plain 명 (myeong)."
     },
     {
       "id": "ko-beon",
@@ -5790,7 +5787,7 @@
         "bound",
         "counter"
       ],
-      "notes": "番 (fān). 한 번 'once', 몇 번 'how many times / what number'."
+      "notes": "番 (fān). 한 번 (han beon) 'once', 몇 번 (myeot beon) 'how many times / what number'."
     },
     {
       "id": "ko-cheung",
@@ -5803,7 +5800,7 @@
         "bound",
         "counter"
       ],
-      "notes": "層 (céng). 삼 층 '3rd floor', with Sino numbers."
+      "notes": "層 (céng). 삼 층 (sam cheung) '3rd floor', with Sino numbers."
     },
     {
       "id": "ko-ttae",
@@ -5815,7 +5812,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "어릴 때 'when I was young'. Follows a modifier, not a noun."
+      "notes": "어릴 때 (eoril ttae) 'when I was young'. Follows a modifier, not a noun."
     },
     {
       "id": "ko-got",
@@ -5826,7 +5823,7 @@
         "bound",
         "dependent-noun"
       ],
-      "notes": "More written than 데. 좋은 곳 'a nice place'."
+      "notes": "More written than 데 (de). 좋은 곳 (joeun got) 'a nice place'."
     },
     {
       "id": "ko-mal",
@@ -5835,7 +5832,7 @@
       "tags": [
         "basics"
       ],
-      "notes": "Native Korean. 한국말 = Korean language. Homophone with 말 'horse'."
+      "notes": "Native Korean. 한국말 (hangungmal) = Korean language. Homophone with 말 (mal) 'horse'."
     },
     {
       "id": "ko-iyagi",
@@ -5844,7 +5841,7 @@
       "tags": [
         "basics"
       ],
-      "notes": "얘기 is the contracted form used in speech. 얘기하다 'to talk'."
+      "notes": "얘기 (yaegi) is the contracted form used in speech. 얘기하다 (yaegihada) 'to talk'."
     },
     {
       "id": "ko-eumsik",
@@ -5854,7 +5851,7 @@
         "food",
         "sino-korean"
       ],
-      "notes": "飮食 (yǐnshí) 'drink + eat'. The general word; 밥 is a meal, 요리 a dish."
+      "notes": "飮食 (yǐnshí) 'drink + eat'. The general word; 밥 (bap) is a meal, 요리 (yori) a dish."
     },
     {
       "id": "ko-mulgeon",
@@ -5894,7 +5891,7 @@
       "tags": [
         "shopping"
       ],
-      "notes": "Pronounced 갑. More everyday than 가격: 값이 싸요."
+      "notes": "More everyday than 가격 (gagyeok): 값이 싸요 (gapsi ssayo)."
     },
     {
       "id": "ko-beonho",
@@ -5904,7 +5901,7 @@
         "objects",
         "sino-korean"
       ],
-      "notes": "番號 (fānhào). 전화번호 'phone number'."
+      "notes": "番號 (fānhào). 전화번호 (jeonhwabeonho) 'phone number'."
     },
     {
       "id": "ko-nara",
@@ -5913,7 +5910,7 @@
       "tags": [
         "places"
       ],
-      "notes": "Native Korean. 어느 나라에서 왔어요? 'what country are you from?'"
+      "notes": "Native Korean. 어느 나라에서 왔어요 (eoneu naraeseo wasseoyo)? 'what country are you from?'"
     },
     {
       "id": "ko-nal",
@@ -5922,7 +5919,7 @@
       "tags": [
         "time"
       ],
-      "notes": "Native Korean. 그날 'that day'. Compare Sino 일 (日) used in dates."
+      "notes": "Native Korean. 그날 (geunal) 'that day'. Compare Sino 일 (il) (日) used in dates."
     },
     {
       "id": "ko-sori",
@@ -5939,7 +5936,7 @@
       "tags": [
         "places"
       ],
-      "notes": "자리 있어요? 'is this seat taken?'"
+      "notes": "자리 있어요 (jari isseoyo)? 'is this seat taken?'"
     },
     {
       "id": "ko-eoreum",
@@ -5948,7 +5945,7 @@
       "tags": [
         "food"
       ],
-      "notes": "얼다 'to freeze' + -음. 얼음 빼 주세요 'no ice, please'."
+      "notes": "얼다 (eolda) 'to freeze' + -음 (eum). 얼음 빼 주세요 (eoreum ppae juseyo) 'no ice, please'."
     },
     {
       "id": "ko-keop",
@@ -5969,7 +5966,7 @@
         "objects",
         "loanword"
       ],
-      "notes": "From Portuguese tabaco, via Japanese たばこ (tabako). 담배 피우다 'to smoke'."
+      "notes": "From Portuguese tabaco, via Japanese たばこ (tabako). 담배 피우다 (dambae piuda) 'to smoke'."
     },
     {
       "id": "ko-sinmun",
@@ -5989,7 +5986,7 @@
         "basics",
         "sino-korean"
       ],
-      "notes": "趣味 (qùwèi) 'interest + flavor'. 취미가 뭐예요? is a small-talk staple."
+      "notes": "趣味 (qùwèi) 'interest + flavor'. 취미가 뭐예요 (chwimiga mwoyeyo)? is a small-talk staple."
     },
     {
       "id": "ko-gyejeol",
@@ -6058,7 +6055,7 @@
         "places",
         "sino-korean"
       ],
-      "notes": "出口 (chūkǒu). Subway meetups are set by exit number: 2번 출구."
+      "notes": "出口 (chūkǒu). Subway meetups are set by exit number: 2번 출구 (beon chulgu)."
     },
     {
       "id": "ko-ipgu",
@@ -6088,7 +6085,7 @@
         "objects",
         "sino-korean"
       ],
-      "notes": "旅券 (lǚquàn) 'travel certificate', via Japanese 旅券. Pronounced 여꿘."
+      "notes": "旅券 (lǚquàn) 'travel certificate', via Japanese 旅券. Pronounced 여꿘 (yeokkwon)."
     },
     {
       "id": "ko-iyu",
@@ -6156,7 +6153,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "르-irregular: 몰라요. Softer and more polite: 잘 모르겠어요 'I'm not sure'."
+      "notes": "르 (reu)-irregular: 몰라요 (mollayo). Softer and more polite: 잘 모르겠어요 (jal moreugesseoyo) 'I'm not sure'."
     },
     {
       "id": "ko-danida",
@@ -6165,7 +6162,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 다녀요. 회사에 다녀요 'I work at a company'."
+      "notes": "Polite: 다녀요 (danyeoyo). 회사에 다녀요 (hoesae danyeoyo) 'I work at a company'."
     },
     {
       "id": "ko-jjikda",
@@ -6174,7 +6171,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 찍어요. 사진 찍어 주세요 'please take a photo'."
+      "notes": "Polite: 찍어요 (jjigeoyo). 사진 찍어 주세요 (sajin jjigeo juseyo) 'please take a photo'."
     },
     {
       "id": "ko-bureuda",
@@ -6183,7 +6180,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "르-irregular: 불러요. 노래 불러요 'sing a song'. Also 'to be full' (배부르다)."
+      "notes": "르 (reu)-irregular: 불러요 (bulleoyo). 노래 불러요 (norae bulleoyo) 'sing a song'. Also 'to be full' (배부르다 (baebureuda))."
     },
     {
       "id": "ko-nota",
@@ -6192,7 +6189,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 놓아요, contracted to 놔요."
+      "notes": "Polite: 놓아요 (noayo), contracted to 놔요 (nwayo)."
     },
     {
       "id": "ko-gajyeooda",
@@ -6201,7 +6198,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "가지다 'to have' + 오다. 가져가다 = 'to take away'."
+      "notes": "가지다 (gajida) 'to have' + 오다 (oda). 가져가다 (gajyeogada) = 'to take away'."
     },
     {
       "id": "ko-naoda",
@@ -6210,7 +6207,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 나와요. Food 나와요 when it arrives at your table."
+      "notes": "Polite: 나와요 (nawayo). Food 나와요 (nawayo) when it arrives at your table."
     },
     {
       "id": "ko-deureooda",
@@ -6219,7 +6216,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 들어와요. Pairs with 들어가다."
+      "notes": "Polite: 들어와요 (deureowayo). Pairs with 들어가다 (deureogada)."
     },
     {
       "id": "ko-naeda",
@@ -6229,7 +6226,7 @@
         "verbs",
         "shopping"
       ],
-      "notes": "Polite: 내요. 돈 내다 'to pay'; 숙제 내다 'to hand in homework'."
+      "notes": "Polite: 내요 (naeyo). 돈 내다 (don naeda) 'to pay'; 숙제 내다 (sukje naeda) 'to hand in homework'."
     },
     {
       "id": "ko-beorida",
@@ -6238,7 +6235,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 버려요. As an auxiliary it adds finality: 잊어버리다."
+      "notes": "Polite: 버려요 (beoryeoyo). As an auxiliary it adds finality: 잊어버리다 (ijeobeorida)."
     },
     {
       "id": "ko-neutda",
@@ -6248,7 +6245,7 @@
         "verbs",
         "adjectives"
       ],
-      "notes": "Polite: 늦어요. 늦어서 죄송합니다 'sorry I'm late'."
+      "notes": "Polite: 늦어요 (neujeoyo). 늦어서 죄송합니다 (neujeoseo joesonghamnida) 'sorry I'm late'."
     },
     {
       "id": "ko-sikida",
@@ -6258,7 +6255,7 @@
         "verbs",
         "food"
       ],
-      "notes": "Polite: 시켜요. 뭐 시킬까요? 'what should we order?'"
+      "notes": "Polite: 시켜요 (sikyeoyo). 뭐 시킬까요 (mwo sikilkkayo)? 'what should we order?'"
     },
     {
       "id": "ko-japda",
@@ -6267,7 +6264,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 잡아요. 택시 잡다 'to catch a taxi'."
+      "notes": "Polite: 잡아요 (jabayo). 택시 잡다 (taeksi japda) 'to catch a taxi'."
     },
     {
       "id": "ko-geolda",
@@ -6276,7 +6273,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 걸어요. 전화 걸다 'to make a call'."
+      "notes": "Polite: 걸어요 (georeoyo). 전화 걸다 (jeonhwa geolda) 'to make a call'."
     },
     {
       "id": "ko-jinada",
@@ -6286,7 +6283,7 @@
         "verbs",
         "time"
       ],
-      "notes": "Polite: 지나요. 지난 = 'last, past' as a modifier."
+      "notes": "Polite: 지나요 (jinayo). 지난 (jinan) = 'last, past' as a modifier."
     },
     {
       "id": "ko-namda",
@@ -6295,7 +6292,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 남아요."
+      "notes": "Polite: 남아요 (namayo)."
     },
     {
       "id": "ko-saenggida",
@@ -6304,7 +6301,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Polite: 생겨요. Behind 잘생기다 'good-looking'."
+      "notes": "Polite: 생겨요 (saenggyeoyo). Behind 잘생기다 (jalsaenggida) 'good-looking'."
     },
     {
       "id": "ko-yaegihada",
@@ -6313,7 +6310,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "From 이야기. More casual than 말하다."
+      "notes": "From 이야기 (iyagi). More casual than 말하다 (malhada)."
     },
     {
       "id": "ko-deusida",
@@ -6323,7 +6320,7 @@
         "verbs",
         "food"
       ],
-      "notes": "Honorific of 먹다, used ABOUT the listener. 맛있게 드세요 'enjoy your meal'."
+      "notes": "Honorific of 먹다 (meokda), used ABOUT the listener. 맛있게 드세요 (masitge deuseyo) 'enjoy your meal'."
     },
     {
       "id": "ko-gyesida",
@@ -6332,7 +6329,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Honorific of 있다. Behind 안녕히 계세요."
+      "notes": "Honorific of 있다 (itda). Behind 안녕히 계세요 (annyeonghi gyeseyo)."
     },
     {
       "id": "ko-deurida",
@@ -6341,7 +6338,7 @@
       "tags": [
         "verbs"
       ],
-      "notes": "Humble form of 주다, used about YOUR action toward someone senior. 도와드릴까요? 'may I help you?'"
+      "notes": "Humble form of 주다 (juda), used about YOUR action toward someone senior. 도와드릴까요 (dowadeurilkkayo)? 'may I help you?'"
     },
     {
       "id": "ko-jeokda",
@@ -6350,7 +6347,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 적어요. Opposite of 많다. Don't confuse with 작다 'small'."
+      "notes": "Polite: 적어요 (jeogeoyo). Opposite of 많다 (manta). Don't confuse with 작다 (jakda) 'small'."
     },
     {
       "id": "ko-jaemieopda",
@@ -6359,7 +6356,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "재미 'fun' + 없다."
+      "notes": "재미 (jaemi) 'fun' + 없다 (eopda)."
     },
     {
       "id": "ko-ttatteuthada",
@@ -6369,7 +6366,7 @@
         "adjectives",
         "weather"
       ],
-      "notes": "Polite: 따뜻해요. Also used of people: 따뜻한 사람."
+      "notes": "Polite: 따뜻해요 (ttatteuthaeyo). Also used of people: 따뜻한 사람 (ttatteuthan saram)."
     },
     {
       "id": "ko-siwonhada",
@@ -6380,7 +6377,7 @@
         "weather",
         "food"
       ],
-      "notes": "Polite: 시원해요. Confusingly also said of piping-hot soup — it means 'hits the spot'."
+      "notes": "Polite: 시원해요 (siwonhaeyo). Confusingly also said of piping-hot soup — it means 'hits the spot'."
     },
     {
       "id": "ko-gakkapda",
@@ -6390,7 +6387,7 @@
         "adjectives",
         "places"
       ],
-      "notes": "ㅂ-irregular: 가까워요."
+      "notes": "ㅂ-irregular: 가까워요 (gakkawoyo)."
     },
     {
       "id": "ko-meolda",
@@ -6400,7 +6397,7 @@
         "adjectives",
         "places"
       ],
-      "notes": "Polite: 멀어요."
+      "notes": "Polite: 멀어요 (meoreoyo)."
     },
     {
       "id": "ko-bokjaphada",
@@ -6410,7 +6407,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "복잡 = 複雜 (fùzá). Used for crowds and traffic as much as for problems."
+      "notes": "복잡 (bokjap) = 複雜 (fùzá). Used for crowds and traffic as much as for problems."
     },
     {
       "id": "ko-neolda",
@@ -6419,7 +6416,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 넓어요, pronounced 널버요."
+      "notes": "Polite: 넓어요 (neolbeoyo)."
     },
     {
       "id": "ko-jopda",
@@ -6428,7 +6425,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 좁아요."
+      "notes": "Polite: 좁아요 (jobayo)."
     },
     {
       "id": "ko-biseuthada",
@@ -6437,7 +6434,7 @@
       "tags": [
         "adjectives"
       ],
-      "notes": "Polite: 비슷해요."
+      "notes": "Polite: 비슷해요 (biseuthaeyo)."
     },
     {
       "id": "ko-ganeunghada",
@@ -6447,7 +6444,7 @@
         "adjectives",
         "sino-korean"
       ],
-      "notes": "가능 = 可能 (kěnéng). Negated: 불가능하다."
+      "notes": "가능 (ganeung) = 可能 (kěnéng). Negated: 불가능하다 (bulganeunghada)."
     },
     {
       "id": "ko-eotteota",
@@ -6457,7 +6454,7 @@
         "adjectives",
         "questions"
       ],
-      "notes": "ㅎ-irregular: 어때요? 'how is it / how about it?' — one of the most-used questions in Korean."
+      "notes": "ㅎ-irregular: 어때요 (eottaeyo)? 'how is it / how about it?' — one of the most-used questions in Korean."
     },
     {
       "id": "ko-ibeon",
@@ -6466,7 +6463,7 @@
       "tags": [
         "time"
       ],
-      "notes": "이 'this' + 番 (fān). 이번 주 'this week', 이번 주말 'this weekend'."
+      "notes": "이 (i) 'this' + 番 (fān). 이번 주 (ibeon ju) 'this week', 이번 주말 (ibeon jumal) 'this weekend'."
     },
     {
       "id": "ko-jinan",
@@ -6477,7 +6474,7 @@
         "bound",
         "determiner"
       ],
-      "notes": "From 지나다. 지난주 'last week', 지난달 'last month'."
+      "notes": "From 지나다 (jinada). 지난주 (jinanju) 'last week', 지난달 (jinandal) 'last month'."
     },
     {
       "id": "ko-olhae",
@@ -6486,7 +6483,7 @@
       "tags": [
         "time"
       ],
-      "notes": "Native Korean: 올 'this' + 해 'year'."
+      "notes": "Native Korean: 올 (ol) 'this' + 해 (hae) 'year'."
     },
     {
       "id": "ko-jangnyeon",
@@ -6496,7 +6493,7 @@
         "time",
         "sino-korean"
       ],
-      "notes": "昨年 (zuónián). Pronounced 장년."
+      "notes": "昨年 (zuónián)."
     },
     {
       "id": "ko-naenyeon",
@@ -6506,7 +6503,7 @@
         "time",
         "sino-korean"
       ],
-      "notes": "來年 (láinián) 'coming year' — same 來 as 내일 來日."
+      "notes": "來年 (láinián) 'coming year' — same 來 as 내일 (naeil) 來日."
     },
     {
       "id": "ko-more",
@@ -6515,7 +6512,7 @@
       "tags": [
         "time"
       ],
-      "notes": "Native Korean. 그저께 = 'the day before yesterday'."
+      "notes": "Native Korean. 그저께 (geujeokke) = 'the day before yesterday'."
     }
   ]
 }
