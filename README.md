@@ -21,6 +21,8 @@ Click **Verify & save**. The app will load the decks below over
 
 - **greek-alphabet** — Greek letters and their names
 - **elements** — chemical element symbols → names
+- **korean-vocab-core** — 681 high-frequency Korean words, English → Hangul + romanization,
+  with etymology notes (hanja for Sino-Korean, source language for loanwords)
 
 ## Format
 
