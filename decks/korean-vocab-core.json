@@ -97,16 +97,6 @@
       "notes": "Native Korean contraction; exact origin debated. Enormously useful — declines an offer politely too."
     },
     {
-      "id": "ko-sillyehamnida",
-      "front": "excuse me",
-      "back": "실례합니다 (sillyehamnida)",
-      "tags": [
-        "greetings",
-        "sino-korean"
-      ],
-      "notes": "실례 (sillye) = 失禮 (shīlǐ) 'to lose etiquette'."
-    },
-    {
       "id": "ko-jeogiyo",
       "front": "excuse me — to get attention",
       "back": "저기요 (jeogiyo)\n저기요, 여기요! (jeogiyo, yeogiyo!) — Excuse me, over here!",
@@ -157,10 +147,11 @@
     {
       "id": "ko-bangapseumnida",
       "front": "nice to meet you",
-      "back": "반갑습니다 (bangapseumnida)",
+      "back": "반가워요 (bangawoyo)",
       "tags": [
         "greetings"
-      ]
+      ],
+      "notes": "From 반갑다 (bangapda), a ㅂ-irregular. The formal version is 반갑습니다 (bangapseumnida); 반가워요 (bangawoyo) is what you actually say."
     },
     {
       "id": "ko-algesseoyo",
